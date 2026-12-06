@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>hax-lab</title>
+    <title>HAX Lab</title>
     <link>https://lab.hax.cloud/</link>
     <description>HAX Lab: learn web development by shipping real HAX work, from onboarding to your first contribution</description>
     <copyright>Copyright (C) 2026 https://lab.hax.cloud</copyright>

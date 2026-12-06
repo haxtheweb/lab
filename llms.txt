@@ -1,4 +1,4 @@
-# hax-lab
+# HAX Lab
 
 > HAX Lab: learn web development by shipping real HAX work, from onboarding to your first contribution
 
