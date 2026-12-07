@@ -1,5 +1,9 @@
 # HAX Lab
 
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/haxtheweb/lab/badge)](https://securityscorecards.dev/viewer/?uri=github.com/haxtheweb/lab)
+[![License](https://img.shields.io/github/license/haxtheweb/lab)](https://github.com/haxtheweb/lab/blob/master/LICENSE.md)
+
 This repository is the HAX Lab site, published at [lab.hax.cloud](https://lab.hax.cloud): what HAX Lab is and how it works, SIIP (the Sustainable Impact and Innovation Pipeline), graduates, faculty and funding, outcomes, and the onboarding course that takes students and junior developers from zero to their first HAX contribution. It is a HAXsite: run `npm start` (or `hax serve`) in this folder to work on it locally. Students fork it as part of onboarding.
 
 The commits here also help associate github user names to past contributors
