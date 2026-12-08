@@ -845,11 +845,27 @@
             }
         },
         {
+            "id": "item-f542f016-79b2-4852-ba7c-1d4fd043a51c",
+            "indent": 2,
+            "location": "pages/item-f542f016-79b2-4852-ba7c-1d4fd043a51c/index.html",
+            "slug": "run-backend-from-source",
+            "order": 3,
+            "parent": "item-into-hax",
+            "title": "Run the backend from source",
+            "description": "",
+            "metadata": {
+                "created": 1796771923,
+                "updated": 1796771923,
+                "images": [],
+                "videos": []
+            }
+        },
+        {
             "id": "item-capstone",
             "indent": 2,
             "location": "pages/item-capstone/index.html",
             "slug": "capstone",
-            "order": 3,
+            "order": 4,
             "parent": "item-into-hax",
             "title": "Capstone: your own HAX site",
             "description": "",
@@ -864,7 +880,7 @@
             "indent": 2,
             "location": "pages/item-next-steps/index.html",
             "slug": "next-steps",
-            "order": 4,
+            "order": 5,
             "parent": "item-into-hax",
             "title": "Next: join HAX Lab",
             "description": "",
