@@ -48,8 +48,6 @@
             "inspiredByTheme": null,
             "acceptsDesignSystems": true,
             "variables": {
-                "network": "hax",
-                "networkCurrent": "lab",
                 "eraPalette": true,
                 "footerLinks": [
                     {
