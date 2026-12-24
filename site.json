@@ -26,6 +26,17 @@
             "sameAs": [
                 "https://github.com/haxtheweb",
                 "https://github.com/haxtheweb/lab"
+            ],
+            "keywords": [
+                "HAX Lab",
+                "learn web development",
+                "open source contribution",
+                "contributor onboarding",
+                "web components",
+                "SIIP"
+            ],
+            "mcp": [
+                "https://mcp.hax.cloud/mcp"
             ]
         },
         "theme": {
