@@ -1,0 +1,21 @@
+{
+  "lens": "Perguntar",
+  "lensSay": "Lente Perguntar. Selecione qualquer parte desta lição para obter um prompt sobre ela para seu parceiro de estudos com IA.",
+  "about": "Coloque os óculos. No Lab, eles adicionam a lente Perguntar: aponte qualquer parte de uma lição e copie um prompt sobre ela para um parceiro de estudos com IA",
+  "emptyTitle": "Aponte o que você quer entender",
+  "emptyHint": "Selecione um parágrafo, uma etapa, um trecho de código ou um vídeo desta lição. Você recebe um prompt para colar em um assistente de IA, feito para ajudar você a aprender em vez de fazer por você.",
+  "ask": "O que você quer saber?",
+  "own": "Ou pergunte com suas palavras (opcional)",
+  "copy": "Copiar prompt",
+  "change": "Escolher outra parte",
+  "preview": "Pré-visualização do prompt",
+  "copied": "Prompt copiado. Cole no seu assistente de IA.",
+  "blocked": "A cópia está bloqueada aqui. O prompt está selecionado abaixo: copie-o de lá.",
+  "picked": "{kind} escolhido.",
+  "reminder": "Leia a resposta, depois feche o chat e faça você mesmo. Se não consegue explicar em voz alta, você ainda não domina o assunto.",
+  "ask-explain": "Explique de forma simples",
+  "ask-example": "Mostre um pequeno exemplo",
+  "ask-quiz": "Faça um quiz comigo",
+  "ask-why": "Por que isso importa?",
+  "ask-hax": "Como isso se encaixa no HAX?"
+}

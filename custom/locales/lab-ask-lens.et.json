@@ -1,0 +1,21 @@
+{
+  "lens": "Küsi",
+  "lensSay": "Küsimise lääts. Vali selle õppetüki mis tahes osa, et saada selle kohta viip oma tehisarust õpikaaslasele.",
+  "about": "Pane prillid ette. Labis lisavad need küsimise läätse: osuta õppetüki mis tahes osale ja kopeeri selle kohta viip tehisarust õpikaaslasele",
+  "emptyTitle": "Osuta sellele, millest tahad aru saada",
+  "emptyHint": "Vali selles õppetükis lõik, samm, koodijupp või video. Saad viiba, mille võid kleepida tehisaruabilisse; see on tehtud aitama sul seda õppida, mitte seda sinu eest ära tegema.",
+  "ask": "Mida tahad teada?",
+  "own": "Või küsi oma sõnadega (valikuline)",
+  "copy": "Kopeeri viip",
+  "change": "Vali teine osa",
+  "preview": "Viiba eelvaade",
+  "copied": "Viip kopeeritud. Kleebi see oma tehisaruabilisse.",
+  "blocked": "Siin on kopeerimine blokeeritud. Viip on allpool valitud: kopeeri see sealt.",
+  "picked": "Valitud: {kind}.",
+  "reminder": "Loe vastus läbi, seejärel sulge vestlus ja tee ise. Kui sa ei suuda seda valjusti selgitada, pole see sul veel selge.",
+  "ask-explain": "Selgita lihtsalt",
+  "ask-example": "Näita väikest näidet",
+  "ask-quiz": "Küsitle mind",
+  "ask-why": "Miks see on oluline?",
+  "ask-hax": "Kuidas see HAX-iga seostub?"
+}

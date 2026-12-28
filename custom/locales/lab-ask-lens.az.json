@@ -1,0 +1,21 @@
+{
+  "lens": "Soruş",
+  "lensSay": "Soruş linzası. Bu dərsin istənilən hissəsini seçin və onun haqqında süni intellekt dərs yoldaşınız üçün sorğu alın.",
+  "about": "Eynəkləri taxın. Lab saytında onlar Soruş linzasını əlavə edir: dərsin istənilən hissəsini göstərin və onun haqqında süni intellekt dərs yoldaşı üçün sorğu kopyalayın",
+  "emptyTitle": "Anlamaq istədiyiniz yeri göstərin",
+  "emptyHint": "Bu dərsdə abzas, addım, kod və ya video seçin. Süni intellekt köməkçisinə yapışdırmaq üçün sorğu alacaqsınız; o, işi sizin yerinizə görmək üçün yox, öyrənməyinizə kömək etmək üçün hazırlanıb.",
+  "ask": "Nəyi bilmək istəyirsiniz?",
+  "own": "Və ya öz sözlərinizlə soruşun (istəyə bağlı)",
+  "copy": "Sorğunu kopyala",
+  "change": "Başqa hissə seç",
+  "preview": "Sorğunun önizləməsi",
+  "copied": "Sorğu kopyalandı. Onu süni intellekt köməkçinizə yapışdırın.",
+  "blocked": "Burada kopyalama bloklanıb. Sorğu aşağıda seçilib: oradan kopyalayın.",
+  "picked": "{kind} seçildi.",
+  "reminder": "Cavabı oxuyun, sonra söhbəti bağlayıb özünüz edin. Onu ucadan izah edə bilmirsinizsə, hələ mənimsəməmisiniz.",
+  "ask-explain": "Sadə dildə izah et",
+  "ask-example": "Kiçik nümunə göstər",
+  "ask-quiz": "Mənə sual ver",
+  "ask-why": "Bu niyə vacibdir?",
+  "ask-hax": "Bu, HAX-a necə uyğun gəlir?"
+}

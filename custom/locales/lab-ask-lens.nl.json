@@ -1,0 +1,21 @@
+{
+  "lens": "Vragen",
+  "lensSay": "Lens Vragen. Selecteer een onderdeel van deze les om er een prompt over te krijgen voor je AI-studiemaatje.",
+  "about": "Zet de bril op. In Lab voegt die de lens Vragen toe: wijs een deel van een les aan en kopieer een prompt erover voor een AI-studiemaatje",
+  "emptyTitle": "Wijs aan wat je wilt begrijpen",
+  "emptyHint": "Selecteer een alinea, een stap, wat code of een video in deze les. Je krijgt een prompt om in een AI-assistent te plakken, bedoeld om je het te helpen leren in plaats van het voor je te doen.",
+  "ask": "Wat wil je weten?",
+  "own": "Of vraag het in je eigen woorden (optioneel)",
+  "copy": "Prompt kopiëren",
+  "change": "Een ander deel kiezen",
+  "preview": "Voorbeeld van de prompt",
+  "copied": "Prompt gekopieerd. Plak hem in je AI-assistent.",
+  "blocked": "Kopiëren is hier geblokkeerd. De prompt is hieronder geselecteerd: kopieer hem daar.",
+  "picked": "{kind} gekozen.",
+  "reminder": "Lees het antwoord, sluit dan de chat en doe het zelf. Als je het niet hardop kunt uitleggen, beheers je het nog niet.",
+  "ask-explain": "Leg het eenvoudig uit",
+  "ask-example": "Laat een klein voorbeeld zien",
+  "ask-quiz": "Overhoor me",
+  "ask-why": "Waarom is het belangrijk?",
+  "ask-hax": "Hoe past het in HAX?"
+}

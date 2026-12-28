@@ -1,0 +1,21 @@
+{
+  "lens": "Kysy",
+  "lensSay": "Kysy-linssi. Valitse mikä tahansa tämän oppitunnin osa saadaksesi siitä kehotteen tekoälyopiskelukaverillesi.",
+  "about": "Laita suojalasit päähän. Labissa ne lisäävät Kysy-linssin: osoita mitä tahansa oppitunnin kohtaa ja kopioi siitä kehote tekoälyopiskelukaverille",
+  "emptyTitle": "Osoita, mitä haluat ymmärtää",
+  "emptyHint": "Valitse tältä oppitunnilta kappale, vaihe, pätkä koodia tai video. Saat tekoälyavustajaan liitettävän kehotteen, jonka tarkoitus on auttaa sinua oppimaan eikä tehdä asiaa puolestasi.",
+  "ask": "Mitä haluat tietää?",
+  "own": "Tai kysy omin sanoin (valinnainen)",
+  "copy": "Kopioi kehote",
+  "change": "Valitse toinen osa",
+  "preview": "Kehotteen esikatselu",
+  "copied": "Kehote kopioitu. Liitä se tekoälyavustajaasi.",
+  "blocked": "Kopiointi on estetty täällä. Kehote on valittuna alla: kopioi se sieltä.",
+  "picked": "Valittu: {kind}.",
+  "reminder": "Lue vastaus, sulje sitten keskustelu ja tee se itse. Jos et osaa selittää sitä ääneen, et vielä hallitse sitä.",
+  "ask-explain": "Selitä yksinkertaisesti",
+  "ask-example": "Näytä pieni esimerkki",
+  "ask-quiz": "Kuulustele minua",
+  "ask-why": "Miksi sillä on väliä?",
+  "ask-hax": "Miten se liittyy HAXiin?"
+}

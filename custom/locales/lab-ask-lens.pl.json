@@ -1,0 +1,21 @@
+{
+  "lens": "Zapytaj",
+  "lensSay": "Soczewka pytań. Zaznacz dowolną część tej lekcji, aby otrzymać polecenie dla swojego kompana do nauki AI.",
+  "about": "Załóż gogle. W Lab dodają soczewkę „Zapytaj”: wskaż dowolną część lekcji i skopiuj polecenie na jej temat dla kompana do nauki AI",
+  "emptyTitle": "Wskaż, co chcesz zrozumieć",
+  "emptyHint": "Zaznacz akapit, krok, fragment kodu lub film w tej lekcji. Dostaniesz polecenie do wklejenia asystentowi AI, ułożone tak, by pomógł Ci się tego nauczyć, a nie zrobił to za Ciebie.",
+  "ask": "Co chcesz wiedzieć?",
+  "own": "Albo zapytaj własnymi słowami (opcjonalnie)",
+  "copy": "Kopiuj polecenie",
+  "change": "Wybierz inną część",
+  "preview": "Podgląd polecenia",
+  "copied": "Skopiowano polecenie. Wklej je do swojego asystenta AI.",
+  "blocked": "Kopiowanie jest tu zablokowane. Polecenie jest zaznaczone poniżej: skopiuj je stamtąd.",
+  "picked": "Wybrano: {kind}.",
+  "reminder": "Przeczytaj odpowiedź, potem zamknij czat i zrób to samodzielnie. Jeśli nie umiesz wyjaśnić tego na głos, jeszcze tego nie opanowałeś(-aś).",
+  "ask-explain": "Wyjaśnij to prosto",
+  "ask-example": "Pokaż mały przykład",
+  "ask-quiz": "Przepytaj mnie",
+  "ask-why": "Dlaczego to ważne?",
+  "ask-hax": "Jak to się wpisuje w HAX?"
+}

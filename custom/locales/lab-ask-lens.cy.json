@@ -1,0 +1,21 @@
+{
+  "lens": "Gofyn",
+  "lensSay": "Lens Gofyn. Dewiswch unrhyw ran o'r wers hon i gael anogwr amdani ar gyfer eich cyfaill astudio AI.",
+  "about": "Gwisgwch y gogls. Yn Lab maen nhw'n ychwanegu'r lens Gofyn: pwyntiwch at unrhyw ran o wers a chopïwch anogwr amdani ar gyfer cyfaill astudio AI",
+  "emptyTitle": "Pwyntiwch at yr hyn rydych am ei ddeall",
+  "emptyHint": "Dewiswch baragraff, cam, ychydig o god neu fideo yn y wers hon. Cewch anogwr i'w ludo mewn cynorthwyydd AI, wedi'i lunio i'ch helpu i'w ddysgu yn hytrach na'i wneud drosoch.",
+  "ask": "Beth hoffech chi ei wybod?",
+  "own": "Neu gofynnwch yn eich geiriau eich hun (dewisol)",
+  "copy": "Copïo'r anogwr",
+  "change": "Dewis rhan arall",
+  "preview": "Rhagolwg o'r anogwr",
+  "copied": "Anogwr wedi'i gopïo. Gludwch ef yn eich cynorthwyydd AI.",
+  "blocked": "Mae copïo wedi'i rwystro yma. Mae'r anogwr wedi'i ddewis isod: copïwch ef o'r fan honno.",
+  "picked": "{kind} wedi'i ddewis.",
+  "reminder": "Darllenwch yr ateb, yna caewch y sgwrs a gwnewch ef eich hun. Os na allwch ei esbonio'n uchel, dydych chi ddim wedi'i feistroli eto.",
+  "ask-explain": "Esbonio'n syml",
+  "ask-example": "Dangos enghraifft fach",
+  "ask-quiz": "Rho gwis i mi",
+  "ask-why": "Pam mae'n bwysig?",
+  "ask-hax": "Sut mae'n ffitio i mewn i HAX?"
+}

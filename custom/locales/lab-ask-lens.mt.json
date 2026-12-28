@@ -1,0 +1,21 @@
+{
+  "lens": "Staqsi",
+  "lensSay": "Lenti Staqsi. Agħżel kwalunkwe parti ta' din il-lezzjoni biex tikseb prompt dwarha għas-sieħeb tal-istudju AI tiegħek.",
+  "about": "Ilbes in-nuċċalijiet. F'Lab iżidu l-lenti Staqsi: immarka kwalunkwe parti ta' lezzjoni u kkopja prompt dwarha għal sieħeb tal-istudju AI",
+  "emptyTitle": "Immarka dak li trid tifhem",
+  "emptyHint": "Agħżel paragrafu, pass, xi kodiċi jew vidjow f'din il-lezzjoni. Tikseb prompt biex tippejstja f'assistent AI, magħmul biex jgħinek titgħallimha aktar milli jagħmilha għalik.",
+  "ask": "X'tixtieq tkun taf?",
+  "own": "Jew staqsi bi kliemek (mhux obbligatorju)",
+  "copy": "Ikkopja l-prompt",
+  "change": "Agħżel parti oħra",
+  "preview": "Previżjoni tal-prompt",
+  "copied": "Il-prompt ġie kkupjat. Ippejstjah fl-assistent AI tiegħek.",
+  "blocked": "L-ikkupjar huwa mblukkat hawn. Il-prompt magħżul jinsab hawn taħt: ikkupjah minn hemm.",
+  "picked": "Magħżul: {kind}.",
+  "reminder": "Aqra t-tweġiba, imbagħad agħlaq iċ-chat u agħmilha int. Jekk ma tistax tispjegaha b'leħen għoli, għadek ma ħakimthiex.",
+  "ask-explain": "Spjegaha b'mod sempliċi",
+  "ask-example": "Uri eżempju żgħir",
+  "ask-quiz": "Ittestjani",
+  "ask-why": "Għaliex hija importanti?",
+  "ask-hax": "Kif taqbel ma' HAX?"
+}

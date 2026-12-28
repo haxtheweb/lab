@@ -1,0 +1,21 @@
+{
+  "lens": "Pātai",
+  "lensSay": "Arotahi Pātai. Tīpakohia tētahi wāhanga o tēnei akoranga kia whiwhi tohutohu mō tō hoa ako AI e pā ana ki taua mea.",
+  "about": "Kuhuna ngā mōhiti. I Lab ka tāpiri rātou i te arotahi Pātai: tohua tētahi wāhanga o te akoranga ka tārua i te tohutohu mā tētahi hoa ako AI mō taua mea",
+  "emptyTitle": "Tohua te mea e hiahia ana koe ki te mārama",
+  "emptyHint": "Tīpakohia he kōwae, he hipanga, he waehere, he ataata rānei i tēnei akoranga. Ka whiwhi tohutohu koe hei whakapiri ki tētahi kaiāwhina AI, kua hangaia hei āwhina i a koe ki te ako, kaua hei mahi mōu.",
+  "ask": "He aha tāu e hiahia ana ki te mōhio?",
+  "own": "Pātai rānei ki ō ake kupu (kōwhiringa)",
+  "copy": "Tārua te tohutohu",
+  "change": "Kōwhiria tētahi atu wāhanga",
+  "preview": "Arokite tohutohu",
+  "copied": "Kua tāruatia te tohutohu. Whakapiria ki tō kaiāwhina AI.",
+  "blocked": "Kua āraia te tārua i konei. Kua tīpakohia te tohutohu i raro: tāruatia mai i reira.",
+  "picked": "Kua kōwhiria {kind}.",
+  "reminder": "Pānuihia te whakautu, kātahi ka kati i te kōrerorero ka mahi e koe anō. Mēnā kāore e taea e koe te whakamārama ā-waha, kāore anō kia mau i a koe.",
+  "ask-explain": "Whakamāramahia māmātia",
+  "ask-example": "Whakaatuhia he tauira iti",
+  "ask-quiz": "Pātaihia au",
+  "ask-why": "He aha i hira ai?",
+  "ask-hax": "Pēhea te uru o tēnei ki HAX?"
+}

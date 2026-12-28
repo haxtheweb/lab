@@ -1,0 +1,21 @@
+{
+  "lens": "Fiafraigh",
+  "lensSay": "Lionsa fiafraithe. Roghnaigh aon chuid den cheacht seo chun leid a fháil faoi do do chara staidéir AI.",
+  "about": "Cuir ort na gloiní cosanta. Sa Lab cuireann siad an lionsa fiafraithe leis: dírigh ar chuid ar bith de cheacht agus cóipeáil leid faoi do chara staidéir AI",
+  "emptyTitle": "Dírigh ar a dteastaíonn uait a thuiscint",
+  "emptyHint": "Roghnaigh alt, céim, roinnt cóid nó físeán sa cheacht seo. Gheobhaidh tú leid le greamú i gcúntóir AI, déanta chun cabhrú leat é a fhoghlaim seachas é a dhéanamh duit.",
+  "ask": "Cad ba mhaith leat a fháil amach?",
+  "own": "Nó fiafraigh i d’fhocail féin (roghnach)",
+  "copy": "Cóipeáil an leid",
+  "change": "Roghnaigh cuid eile",
+  "preview": "Réamhamharc ar an leid",
+  "copied": "Cóipeáladh an leid. Greamaigh i do chúntóir AI í.",
+  "blocked": "Tá cóipeáil bactha anseo. Tá an leid roghnaithe thíos: cóipeáil as sin í.",
+  "picked": "{kind} roghnaithe.",
+  "reminder": "Léigh an freagra, ansin dún an comhrá agus déan féin é. Mura féidir leat é a mhíniú os ard, níl sé agat fós.",
+  "ask-explain": "Mínigh go simplí é",
+  "ask-example": "Taispeáin sampla beag",
+  "ask-quiz": "Cuir ceisteanna orm",
+  "ask-why": "Cén fáth a bhfuil sé tábhachtach?",
+  "ask-hax": "Conas a luíonn sé le HAX?"
+}

@@ -1,0 +1,21 @@
+{
+  "lens": "Klausti",
+  "lensSay": "Lęšis „Klausti“. Pasirinkite bet kurią šios pamokos dalį ir gaukite apie ją užklausą savo DI mokymosi bičiuliui.",
+  "about": "Užsidėkite akinius. Lab svetainėje jie prideda lęšį „Klausti“: nurodykite bet kurią pamokos dalį ir nukopijuokite apie ją užklausą DI mokymosi bičiuliui",
+  "emptyTitle": "Nurodykite, ką norite suprasti",
+  "emptyHint": "Šioje pamokoje pasirinkite pastraipą, žingsnį, kodo dalį ar vaizdo įrašą. Gausite užklausą, kurią įklijuosite į DI pagalbininką; ji skirta padėti jums išmokti, o ne padaryti už jus.",
+  "ask": "Ką norite sužinoti?",
+  "own": "Arba paklauskite savais žodžiais (neprivaloma)",
+  "copy": "Kopijuoti užklausą",
+  "change": "Pasirinkti kitą dalį",
+  "preview": "Užklausos peržiūra",
+  "copied": "Užklausa nukopijuota. Įklijuokite ją į savo DI pagalbininką.",
+  "blocked": "Čia kopijuoti neleidžiama. Užklausa pažymėta žemiau: nukopijuokite ją iš ten.",
+  "picked": "Pasirinkta: {kind}.",
+  "reminder": "Perskaitykite atsakymą, tada užverkite pokalbį ir padarykite patys. Jei negalite paaiškinti balsu, dar to neįvaldėte.",
+  "ask-explain": "Paaiškink paprastai",
+  "ask-example": "Parodyk mažą pavyzdį",
+  "ask-quiz": "Paklausinėk mane",
+  "ask-why": "Kodėl tai svarbu?",
+  "ask-hax": "Kaip tai dera su HAX?"
+}

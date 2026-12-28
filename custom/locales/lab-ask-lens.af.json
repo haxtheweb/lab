@@ -1,0 +1,21 @@
+{
+  "lens": "Vra",
+  "lensSay": "Vralens. Kies enige deel van hierdie les om 'n opdrag daaroor vir jou KI-studiemaat te kry.",
+  "about": "Sit die bril op. In Lab voeg dit die vralens by: wys na enige deel van 'n les en kopieer 'n opdrag daaroor vir 'n KI-studiemaat",
+  "emptyTitle": "Wys na wat jy wil verstaan",
+  "emptyHint": "Kies 'n paragraaf, 'n stap, kode of 'n video in hierdie les. Jy kry 'n opdrag om in 'n KI-assistent te plak, gemaak om jou te help om dit te leer eerder as om dit vir jou te doen.",
+  "ask": "Wat wil jy weet?",
+  "own": "Of vra in jou eie woorde (opsioneel)",
+  "copy": "Kopieer opdrag",
+  "change": "Kies 'n ander deel",
+  "preview": "Opdragvoorskou",
+  "copied": "Opdrag gekopieer. Plak dit in jou KI-assistent.",
+  "blocked": "Kopiëring word hier geblokkeer. Die opdrag is hieronder gekies: kopieer dit van daar.",
+  "picked": "{kind} gekies.",
+  "reminder": "Lees die antwoord, maak dan die gesels toe en doen dit self. As jy dit nie hardop kan verduidelik nie, ken jy dit nog nie.",
+  "ask-explain": "Verduidelik dit eenvoudig",
+  "ask-example": "Wys 'n klein voorbeeld",
+  "ask-quiz": "Toets my",
+  "ask-why": "Waarom maak dit saak?",
+  "ask-hax": "Hoe pas dit by HAX in?"
+}

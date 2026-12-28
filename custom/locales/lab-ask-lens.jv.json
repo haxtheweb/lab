@@ -1,0 +1,21 @@
+{
+  "lens": "Takon",
+  "lensSay": "Lensa Takon. Pilih bagean endi wae saka wulangan iki kanggo entuk prompt bab kuwi kanggo kanca sinau AI sampeyan.",
+  "about": "Anggonen kacamatane. Ing Lab kacamata iki nambah lensa Takon: tudingen bagean endi wae saka wulangan lan salin prompt bab kuwi kanggo kanca sinau AI",
+  "emptyTitle": "Tudingen apa sing pengin sampeyan mangerteni",
+  "emptyHint": "Pilih paragraf, langkah, kode, utawa video ing wulangan iki. Sampeyan entuk prompt kanggo ditempel ing asisten AI, digawe kanggo ngewangi sampeyan sinau, dudu nggarapake.",
+  "ask": "Sampeyan pengin ngerti apa?",
+  "own": "Utawa takon nganggo tembung sampeyan dhewe (opsional)",
+  "copy": "Salin prompt",
+  "change": "Pilih bagean liya",
+  "preview": "Pratinjau prompt",
+  "copied": "Prompt wis disalin. Tempelen ing asisten AI sampeyan.",
+  "blocked": "Nyalin diblokir ing kene. Prompt ing ngisor wis dipilih: salinen saka kono.",
+  "picked": "{kind} dipilih.",
+  "reminder": "Wacanen wangsulane, banjur tutup obrolan lan garapen dhewe. Yen sampeyan durung bisa nerangake kanthi lisan, tegese durung nguwasani.",
+  "ask-explain": "Terangna kanthi gampang",
+  "ask-example": "Tuduhna conto cilik",
+  "ask-quiz": "Wenehana aku kuis",
+  "ask-why": "Kenapa kuwi penting?",
+  "ask-hax": "Piye gegayutane karo HAX?"
+}

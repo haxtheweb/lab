@@ -1,0 +1,21 @@
+{
+  "lens": "Tanya",
+  "lensSay": "Lensa Tanya. Pilih bagian mana pun dari pelajaran ini untuk mendapatkan prompt tentangnya bagi teman belajar AI Anda.",
+  "about": "Pakai kacamata. Di Lab, ia menambahkan lensa Tanya: tunjuk bagian mana pun dari pelajaran dan salin prompt tentangnya untuk teman belajar AI",
+  "emptyTitle": "Tunjuk yang ingin Anda pahami",
+  "emptyHint": "Pilih paragraf, langkah, potongan kode, atau video dalam pelajaran ini. Anda mendapat prompt untuk ditempelkan ke asisten AI, dibuat untuk membantu Anda mempelajarinya, bukan mengerjakannya untuk Anda.",
+  "ask": "Apa yang ingin Anda ketahui?",
+  "own": "Atau tanyakan dengan kata-kata Anda sendiri (opsional)",
+  "copy": "Salin prompt",
+  "change": "Pilih bagian lain",
+  "preview": "Pratinjau prompt",
+  "copied": "Prompt disalin. Tempelkan ke asisten AI Anda.",
+  "blocked": "Penyalinan diblokir di sini. Prompt sudah diseleksi di bawah: salin dari sana.",
+  "picked": "{kind} dipilih.",
+  "reminder": "Baca jawabannya, lalu tutup obrolan dan kerjakan sendiri. Jika Anda belum bisa menjelaskannya dengan lisan, Anda belum menguasainya.",
+  "ask-explain": "Jelaskan dengan sederhana",
+  "ask-example": "Tunjukkan contoh kecil",
+  "ask-quiz": "Beri saya kuis",
+  "ask-why": "Mengapa ini penting?",
+  "ask-hax": "Bagaimana ini cocok dengan HAX?"
+}

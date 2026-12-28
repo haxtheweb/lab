@@ -1,0 +1,21 @@
+{
+  "lens": "Demandi",
+  "lensSay": "Lenso Demandi. Elektu ajnan parton de ĉi tiu leciono por ricevi peton pri ĝi por via AI-studkunulo.",
+  "about": "Surmetu la okulvitrojn. En Lab ili aldonas la lenson Demandi: montru ajnan parton de leciono kaj kopiu peton pri ĝi por AI-studkunulo",
+  "emptyTitle": "Montru, kion vi volas kompreni",
+  "emptyHint": "Elektu alineon, paŝon, iom da kodo aŭ videon en ĉi tiu leciono. Vi ricevos peton por alglui en AI-asistanton, faritan por helpi vin lerni ĝin anstataŭ fari ĝin por vi.",
+  "ask": "Kion vi volas scii?",
+  "own": "Aŭ demandu per viaj propraj vortoj (nedevige)",
+  "copy": "Kopii la peton",
+  "change": "Elekti alian parton",
+  "preview": "Antaŭrigardo de la peto",
+  "copied": "Peto kopiita. Algluu ĝin en vian AI-asistanton.",
+  "blocked": "Kopiado estas blokita ĉi tie. La peto estas elektita sube: kopiu ĝin de tie.",
+  "picked": "Elektita: {kind}.",
+  "reminder": "Legu la respondon, poste fermu la babilejon kaj faru ĝin mem. Se vi ne povas klarigi ĝin laŭte, vi ankoraŭ ne regas ĝin.",
+  "ask-explain": "Klarigu ĝin simple",
+  "ask-example": "Montru malgrandan ekzemplon",
+  "ask-quiz": "Kvizu min",
+  "ask-why": "Kial ĝi gravas?",
+  "ask-hax": "Kiel ĝi rilatas al HAX?"
+}

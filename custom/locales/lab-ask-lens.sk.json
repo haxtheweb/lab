@@ -1,0 +1,21 @@
+{
+  "lens": "Opýtať sa",
+  "lensSay": "Šošovka Opýtať sa. Vyberte ľubovoľnú časť tejto lekcie a získate o nej výzvu pre svojho študijného AI parťáka.",
+  "about": "Nasaďte si okuliare. V Lab pridávajú šošovku Opýtať sa: ukážte na ľubovoľnú časť lekcie a skopírujte o nej výzvu pre študijného AI parťáka",
+  "emptyTitle": "Ukážte, čomu chcete porozumieť",
+  "emptyHint": "Vyberte v tejto lekcii odsek, krok, kus kódu alebo video. Získate výzvu, ktorú vložíte do AI asistenta a ktorá vám má pomôcť sa to naučiť, nie to urobiť za vás.",
+  "ask": "Čo chcete vedieť?",
+  "own": "Alebo sa opýtajte vlastnými slovami (nepovinné)",
+  "copy": "Kopírovať výzvu",
+  "change": "Vybrať inú časť",
+  "preview": "Náhľad výzvy",
+  "copied": "Výzva bola skopírovaná. Vložte ju do svojho AI asistenta.",
+  "blocked": "Kopírovanie je tu zablokované. Výzva je označená nižšie: skopírujte ju odtiaľ.",
+  "picked": "Vybrané: {kind}.",
+  "reminder": "Prečítajte si odpoveď, potom chat zavrite a urobte to sami. Ak to neviete vysvetliť nahlas, ešte to neovládate.",
+  "ask-explain": "Vysvetliť jednoducho",
+  "ask-example": "Ukázať malý príklad",
+  "ask-quiz": "Vyskúšajte ma",
+  "ask-why": "Prečo na tom záleží?",
+  "ask-hax": "Ako to zapadá do HAX?"
+}

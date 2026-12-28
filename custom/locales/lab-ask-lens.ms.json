@@ -1,0 +1,21 @@
+{
+  "lens": "Tanya",
+  "lensSay": "Lensa Tanya. Pilih mana-mana bahagian pelajaran ini untuk mendapatkan gesaan tentangnya bagi rakan belajar AI anda.",
+  "about": "Pakai gogal. Di Lab, gogal menambah lensa Tanya: tunjuk pada mana-mana bahagian pelajaran dan salin gesaan tentangnya untuk rakan belajar AI",
+  "emptyTitle": "Tunjukkan apa yang anda mahu fahami",
+  "emptyHint": "Pilih perenggan, langkah, kod atau video dalam pelajaran ini. Anda akan mendapat gesaan untuk ditampal ke dalam pembantu AI, dibuat untuk membantu anda mempelajarinya, bukan membuatnya untuk anda.",
+  "ask": "Apa yang anda mahu tahu?",
+  "own": "Atau tanya dengan perkataan anda sendiri (pilihan)",
+  "copy": "Salin gesaan",
+  "change": "Pilih bahagian lain",
+  "preview": "Pratonton gesaan",
+  "copied": "Gesaan disalin. Tampalkannya ke dalam pembantu AI anda.",
+  "blocked": "Penyalinan disekat di sini. Gesaan dipilih di bawah: salin dari situ.",
+  "picked": "{kind} dipilih.",
+  "reminder": "Baca jawapannya, kemudian tutup sembang dan lakukannya sendiri. Jika anda tidak dapat menerangkannya dengan lantang, anda belum menguasainya.",
+  "ask-explain": "Terangkan dengan mudah",
+  "ask-example": "Tunjukkan contoh kecil",
+  "ask-quiz": "Uji saya",
+  "ask-why": "Mengapa ia penting?",
+  "ask-hax": "Bagaimana ia sesuai dalam HAX?"
+}

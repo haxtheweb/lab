@@ -1,0 +1,21 @@
+{
+  "lens": "Pitaj",
+  "lensSay": "Leća Pitaj. Odaberite bilo koji dio ove lekcije da dobijete upit o njemu za svog AI pomoćnika u učenju.",
+  "about": "Stavite naočale. U Labu one dodaju leću Pitaj: pokažite na bilo koji dio lekcije i kopirajte upit o njemu za AI pomoćnika u učenju",
+  "emptyTitle": "Pokažite na ono što želite razumjeti",
+  "emptyHint": "Odaberite pasus, korak, kod ili video u ovoj lekciji. Dobit ćete upit koji ćete zalijepiti u AI asistenta, napravljen da vam pomogne to naučiti, a ne da to uradi umjesto vas.",
+  "ask": "Šta želite znati?",
+  "own": "Ili pitajte svojim riječima (neobavezno)",
+  "copy": "Kopiraj upit",
+  "change": "Odaberite drugi dio",
+  "preview": "Pregled upita",
+  "copied": "Upit je kopiran. Zalijepite ga u svog AI asistenta.",
+  "blocked": "Kopiranje je ovdje blokirano. Upit je označen ispod: kopirajte ga odatle.",
+  "picked": "Odabrano: {kind}.",
+  "reminder": "Pročitajte odgovor, zatim zatvorite razgovor i uradite to sami. Ako to ne možete naglas objasniti, još to niste usvojili.",
+  "ask-explain": "Objasni jednostavno",
+  "ask-example": "Pokaži mali primjer",
+  "ask-quiz": "Ispitaj me",
+  "ask-why": "Zašto je to važno?",
+  "ask-hax": "Kako se to uklapa u HAX?"
+}

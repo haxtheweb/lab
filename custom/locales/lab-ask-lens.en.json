@@ -1,0 +1,21 @@
+{
+  "lens": "Ask",
+  "lensSay": "Ask lens. Select any part of this lesson to get a prompt for your AI study buddy about it.",
+  "about": "Put on the goggles. In Lab they add the Ask lens: point at any part of a lesson and copy a prompt for an AI study buddy about it",
+  "emptyTitle": "Point at what you want to understand",
+  "emptyHint": "Select a paragraph, a step, some code or a video in this lesson. You get a prompt to paste into an AI assistant, made to help you learn it rather than do it for you.",
+  "ask": "What do you want to know?",
+  "own": "Or ask in your own words (optional)",
+  "copy": "Copy prompt",
+  "change": "Pick another part",
+  "preview": "Prompt preview",
+  "copied": "Prompt copied. Paste it into your AI assistant.",
+  "blocked": "Copying is blocked here. The prompt is selected below: copy it from there.",
+  "picked": "{kind} picked.",
+  "reminder": "Read the answer, then close the chat and do it yourself. If you can't explain it out loud, you don't own it yet.",
+  "ask-explain": "Explain it simply",
+  "ask-example": "Show a small example",
+  "ask-quiz": "Quiz me",
+  "ask-why": "Why does it matter?",
+  "ask-hax": "How does it fit into HAX?"
+}

@@ -13,6 +13,8 @@
  * the published packages have the site lens (haxcms-goggles-site.js), so the
  * rest of this site's code runs either way.
  */
+import { fill, lensWords, translatePanel } from "./lab-words.js";
+
 const SITE = "https://lab.hax.cloud/";
 const PRAW = "https://raw.githubusercontent.com/haxtheweb/praw/main/llms.txt";
 
@@ -46,6 +48,10 @@ export const ASKS = [
   ["why", "Why does it matter?", "Why does this matter? What would go wrong if I got it wrong?"],
   ["hax", "How does it fit into HAX?", "How does this connect to the rest of HAX, and where would I see it in a HAX site?"],
 ];
+
+// the names of those choices are read by people, so they are translated; the
+// questions are written to the study buddy, in English like the lesson
+const TEXT = { ...T, ...Object.fromEntries(ASKS.map((a) => ["ask-" + a[0], a[1]])) };
 
 /** the prompt for the study buddy */
 export function promptFor(page, block, ask, own) {
@@ -104,7 +110,7 @@ function definePanel(P) {
   class LabAskPanel extends HaxcmsGogglesPanel {
     constructor() {
       super();
-      this.t = { ...this.t, ...T };
+      translatePanel(this, "lab-ask-lens", TEXT);
       this._peek = "";
       this._changed = () => this.requestUpdate();
     }
@@ -198,7 +204,7 @@ function definePanel(P) {
                   aria-pressed="${State.ask === pair[0] && !State.own.trim() ? "true" : "false"}"
                   @click="${() => State.set({ ask: pair[0], own: "" })}"
                 >
-                  ${pair[1]}
+                  ${this.t["ask-" + pair[0]]}
                 </button>`,
             )}
           </div>
@@ -242,7 +248,7 @@ async function load() {
   const S = both[1];
   definePanel(P);
   return {
-    sayText: T.lensSay,
+    sayText: words.t.lensSay,
     pick(path) {
       const el = S.pageBlock(path);
       if (!el) return null;
@@ -252,19 +258,24 @@ async function load() {
       const block = S.describeBlock(found.node);
       State.pick(S.currentPage(SITE), block);
       const panel = globalThis.document.querySelector("lab-ask-panel");
-      if (panel) panel.said(T.picked.replace("{kind}", block.kind));
+      if (panel) panel.said(fill(words.t.picked, { kind: block.kind }));
     },
     panel: "lab-ask-panel",
   };
 }
 
+const words = lensWords("lab-ask-lens", TEXT);
 import("@haxtheweb/haxcms-elements/lib/core/ui/haxcms-goggles-site.js")
   .then((m) =>
     m.siteLens({
       id: "ask",
-      text: T.lens,
+      get text() {
+        return words.t.lens;
+      },
       icon: "icons:question-answer",
-      about: T.about,
+      get about() {
+        return words.t.about;
+      },
       load,
     }),
   )

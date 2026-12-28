@@ -1,0 +1,21 @@
+{
+  "lens": "Tambaya",
+  "lensSay": "Lens ɗin Tambaya. Zaɓi kowane ɓangare na wannan darasi don samun umarni game da shi ga abokin karatunka na AI.",
+  "about": "Saka tabarau. A Lab suna ƙara lens ɗin Tambaya: nuna kowane ɓangare na darasi ka kwafi umarni game da shi ga abokin karatu na AI",
+  "emptyTitle": "Nuna abin da kake son fahimta",
+  "emptyHint": "Zaɓi sakin layi, mataki, wata lamba ko bidiyo a wannan darasi. Za ka samu umarnin da za ka manna a mataimakin AI, wanda aka tsara don ya taimaka maka koya ba don ya yi maka ba.",
+  "ask": "Me kake son sani?",
+  "own": "Ko ka yi tambaya da kalmominka (zaɓi ne)",
+  "copy": "Kwafi umarni",
+  "change": "Zaɓi wani ɓangare",
+  "preview": "Samfotin umarni",
+  "copied": "An kwafi umarnin. Manna shi a mataimakinka na AI.",
+  "blocked": "An toshe kwafi a nan. An zaɓi umarnin a ƙasa: kwafe shi daga can.",
+  "picked": "An zaɓi {kind}.",
+  "reminder": "Karanta amsar, sannan ka rufe hirar ka yi da kanka. Idan ba za ka iya bayyana shi da baki ba, bai zama naka ba tukuna.",
+  "ask-explain": "Bayyana shi a sauƙaƙe",
+  "ask-example": "Nuna ƙaramin misali",
+  "ask-quiz": "Yi mini tambayoyi",
+  "ask-why": "Me ya sa yake da muhimmanci?",
+  "ask-hax": "Ta yaya ya dace da HAX?"
+}

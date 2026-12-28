@@ -1,0 +1,21 @@
+{
+  "lens": "Tapuy",
+  "lensSay": "Tapuy lente. Kay yachachiypa mayqin partentapas akllay, IA yachaq masiykipaq chaymanta prompt chaskinaykipaq.",
+  "about": "Qhawanakunata churakuy. Lab nisqapi Tapuy lenteta yapan: yachachiypa mayqin partentapas tuyuy, IA yachaq masipaq chaymanta prompt kopiay",
+  "emptyTitle": "Entiendiyta munasqaykita tuyuy",
+  "emptyHint": "Kay yachachiymanta huk t'aqata, ruwayta, código nisqata utaq videota akllay. Huk IA yanapaqman k'askachinapaq promptta chaskinki; yachanaykipaq yanapasunaykipaqmi ruwasqa, manam qampa rantiyki ruwananpaqchu.",
+  "ask": "Imatataq yachayta munanki?",
+  "own": "Utaq kikiykip simiykiwan tapuy (munaspalla)",
+  "copy": "Kamachiyta kopiay",
+  "change": "Huk parteta akllay",
+  "preview": "Promptta ñawpaq qhaway",
+  "copied": "Prompt kopiasqa. IA yanapaqniykiman k'askachiy.",
+  "blocked": "Kaypiqa kopiay hark'asqam. Promptqa urapi akllasqa kachkan: chaymanta kopiay.",
+  "picked": "{kind} akllasqa.",
+  "reminder": "Kutichiyta ñawinchay, chaymanta chatta wichq'ay, kikiyki ruway. Mana rimaspa sut'inchayta atinkichu chayqa, manaraqmi yachankichu.",
+  "ask-explain": "Sasan mana kaspa sut'inchaway",
+  "ask-example": "Huk huch'uy qhawarichiyta rikuchiway",
+  "ask-quiz": "Tapuykunawan pruebaway",
+  "ask-why": "Imanasqataq chaniyuq?",
+  "ask-hax": "Imaynatataq HAX ukhuman tupan?"
+}

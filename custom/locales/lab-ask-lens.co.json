@@ -1,0 +1,21 @@
+{
+  "lens": "Dumandà",
+  "lensSay": "Lente per dumandà. Selezziunate ogni parte di sta lezzione per avè un prompt nant'à ella per u vostru cumpagnu di studiu IA.",
+  "about": "Mettite l'ochjali. In Lab aghjunghjenu a lente per dumandà: puntate ogni parte di una lezzione è cupiate un prompt nant'à ella per un cumpagnu di studiu IA",
+  "emptyTitle": "Puntate ciò chì vo vulete capisce",
+  "emptyHint": "Selezziunate un paragrafu, una tappa, un pezzu di codice o un video in sta lezzione. Ottenite un prompt da incullà in un assistente IA, fattu per aiutavvi à amparà piuttostu chè à fallu per voi.",
+  "ask": "Chì vulete sapè?",
+  "own": "O dumandate cù e vostre parolle (facultativu)",
+  "copy": "Cupià u prompt",
+  "change": "Sceglie un'altra parte",
+  "preview": "Anteprima di u prompt",
+  "copied": "Prompt cupiatu. Incullatelu in u vostru assistente IA.",
+  "blocked": "A copia hè bluccata quì. U prompt hè selezziunatu quì sottu: cupiatelu da quì.",
+  "picked": "{kind} sceltu.",
+  "reminder": "Leghjite a risposta, dopu chjudite a discussione è fatelu voi stessu. S'è vo ùn pudete spiegallu à voce alta, ùn l'avete ancu amparatu.",
+  "ask-explain": "Spiegallu simplicemente",
+  "ask-example": "Mustrà un picculu esempiu",
+  "ask-quiz": "Interrugatemi",
+  "ask-why": "Perchè hè impurtante?",
+  "ask-hax": "Cumu s'inserisce in HAX?"
+}

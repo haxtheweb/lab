@@ -1,0 +1,21 @@
+{
+  "lens": "Bipirse",
+  "lensSay": "Merceka pirsînê. Her beşeke vê dersê hilbijêre da ku li ser wê promptekê ji bo hevalê xwe yê xwendinê yê AI bistînî.",
+  "about": "Berçavkan li çavê xwe bike. Li Lab ew merceka Pirsînê lê zêde dikin: her beşeke dersê nîşan bide û li ser wê promptekê ji bo hevalekî xwendinê yê AI kopî bike",
+  "emptyTitle": "Tiştê ku tu dixwazî fêm bikî nîşan bide",
+  "emptyHint": "Di vê dersê de paragrafek, gavek, hin kod an vîdyoyekê hilbijêre. Tu promptekê distînî ku têxî nav alîkarekî AI; ew hatiye çêkirin da ku alîkariya te bike ku fêr bibî, ne ku li şûna te bike.",
+  "ask": "Tu dixwazî çi bizanî?",
+  "own": "An bi peyvên xwe bipirse (ne mecbûrî)",
+  "copy": "Promptê kopî bike",
+  "change": "Beşeke din hilbijêre",
+  "preview": "Pêşdîtina promptê",
+  "copied": "Prompt hat kopîkirin. Wê têxe nav alîkarê xwe yê AI.",
+  "blocked": "Li vir kopîkirin astengkirî ye. Prompt li jêr hatiye hilbijartin: ji wir kopî bike.",
+  "picked": "{kind} hat hilbijartin.",
+  "reminder": "Bersivê bixwîne, paşê sohbetê bigire û bi xwe bike. Ger nikaribî bi deng rave bikî, hîn ne yê te ye.",
+  "ask-explain": "Bi hêsanî rave bike",
+  "ask-example": "Mînakeke biçûk nîşan bide",
+  "ask-quiz": "Min biceribîne",
+  "ask-why": "Çima girîng e?",
+  "ask-hax": "Çawa di HAX de cih digire?"
+}

@@ -1,0 +1,21 @@
+{
+  "lens": "Nīnau",
+  "lensSay": "Aniani Nīnau. E koho i kekahi ʻāpana o kēia haʻawina no kahi koi no kou hoa aʻo AI e pili ana iā ia.",
+  "about": "E komo i nā makaaniani. Ma Lab, hoʻohui lākou i ke aniani Nīnau: e kuhikuhi i kekahi ʻāpana o kahi haʻawina a kope i koi no kahi hoa aʻo AI e pili ana iā ia",
+  "emptyTitle": "E kuhikuhi i ka mea āu e makemake ai e maopopo",
+  "emptyHint": "E koho i kahi paukū, kahi ʻanuʻu, kekahi code a i ʻole kahi wikiō ma kēia haʻawina. Loaʻa iā ʻoe kahi koi e hoʻopili ai i loko o kahi kōkua AI, i hana ʻia e kōkua iā ʻoe e aʻo, ʻaʻole e hana nāu.",
+  "ask": "He aha kāu e makemake ai e ʻike?",
+  "own": "A i ʻole e nīnau me kāu mau huaʻōlelo ponoʻī (koho)",
+  "copy": "E kope i ke koi",
+  "change": "E koho i ʻāpana ʻē aʻe",
+  "preview": "Nānā mua i ke koi",
+  "copied": "Ua kope ʻia ke koi. E hoʻopili iā ia i loko o kāu kōkua AI.",
+  "blocked": "Ua keakea ʻia ke kope ʻana ma ʻaneʻi. Ua koho ʻia ke koi ma lalo: e kope mai laila.",
+  "picked": "Ua koho ʻia {kind}.",
+  "reminder": "E heluhelu i ka pane, a laila e pani i ke kamaʻilio a hana nāu iho. Inā ʻaʻole hiki iā ʻoe ke wehewehe me ka leo, ʻaʻole nāu ia i kēia manawa.",
+  "ask-explain": "E wehewehe maʻalahi",
+  "ask-example": "E hōʻike i kahi laʻana liʻiliʻi",
+  "ask-quiz": "E nīnau mai iaʻu",
+  "ask-why": "No ke aha he mea nui ia?",
+  "ask-hax": "Pehea e kūpono ai i loko o HAX?"
+}

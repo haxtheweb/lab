@@ -1,0 +1,21 @@
+{
+  "lens": "Soʻrash",
+  "lensSay": "Soʻrash linzasi. Sunʼiy intellekt oʻquv yordamchingiz uchun prompt olish maqsadida bu darsning istalgan qismini tanlang.",
+  "about": "Koʻzoynakni taqing. Lab da u Soʻrash linzasini qoʻshadi: darsning istalgan qismini koʻrsating va u haqida sunʼiy intellekt oʻquv yordamchisi uchun prompt nusxalang",
+  "emptyTitle": "Tushunmoqchi boʻlgan narsangizni koʻrsating",
+  "emptyHint": "Bu darsdan xatboshi, qadam, kod parchasi yoki videoni tanlang. Sunʼiy intellekt yordamchisiga qoʻyish uchun prompt olasiz; u ishni siz uchun bajarishga emas, oʻrganishingizga yordam berishga moʻljallangan.",
+  "ask": "Nimani bilmoqchisiz?",
+  "own": "Yoki oʻz soʻzlaringiz bilan soʻrang (ixtiyoriy)",
+  "copy": "Promptni nusxalash",
+  "change": "Boshqa qismni tanlash",
+  "preview": "Promptni oldindan koʻrish",
+  "copied": "Prompt nusxalandi. Uni sunʼiy intellekt yordamchingizga qoʻying.",
+  "blocked": "Bu yerda nusxalash bloklangan. Prompt quyida belgilangan: uni oʻsha yerdan nusxalang.",
+  "picked": "{kind} tanlandi.",
+  "reminder": "Javobni oʻqing, keyin chatni yopib, oʻzingiz bajaring. Ovoz chiqarib tushuntira olmasangiz, buni hali oʻzlashtirmagansiz.",
+  "ask-explain": "Sodda tushuntirib ber",
+  "ask-example": "Kichik misol koʻrsat",
+  "ask-quiz": "Meni sinab koʻr",
+  "ask-why": "Bu nega muhim?",
+  "ask-hax": "Bu HAX ga qanday mos keladi?"
+}

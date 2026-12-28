@@ -1,0 +1,21 @@
+{
+  "lens": "Pyet",
+  "lensSay": "Lentja Pyet. Zgjidhni çdo pjesë të këtij mësimi për të marrë një kërkesë për shokun tuaj të studimit me AI rreth saj.",
+  "about": "Vendosni syzet. Në Lab ato shtojnë lenten Pyet: tregoni çdo pjesë të një mësimi dhe kopjoni një kërkesë për një shok studimi me AI rreth saj",
+  "emptyTitle": "Tregoni çfarë dëshironi të kuptoni",
+  "emptyHint": "Zgjidhni një paragraf, një hap, pak kod ose një video në këtë mësim. Merrni një kërkesë për ta ngjitur te një asistent AI, e ndërtuar që t'ju ndihmojë ta mësoni, jo ta bëjë për ju.",
+  "ask": "Çfarë dëshironi të dini?",
+  "own": "Ose pyetni me fjalët tuaja (opsionale)",
+  "copy": "Kopjo kërkesën",
+  "change": "Zgjidh një pjesë tjetër",
+  "preview": "Parapamja e kërkesës",
+  "copied": "Kërkesa u kopjua. Ngjiteni te asistenti juaj AI.",
+  "blocked": "Kopjimi është i bllokuar këtu. Kërkesa është e zgjedhur më poshtë: kopjojeni prej andej.",
+  "picked": "U zgjodh: {kind}.",
+  "reminder": "Lexoni përgjigjen, pastaj mbylleni bisedën dhe bëjeni vetë. Nëse nuk e shpjegoni dot me zë të lartë, ende nuk e zotëroni.",
+  "ask-explain": "Shpjegoje thjesht",
+  "ask-example": "Trego një shembull të vogël",
+  "ask-quiz": "Më testo",
+  "ask-why": "Pse ka rëndësi?",
+  "ask-hax": "Si përshtatet me HAX?"
+}

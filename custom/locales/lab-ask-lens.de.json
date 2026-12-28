@@ -1,0 +1,21 @@
+{
+  "lens": "Fragen",
+  "lensSay": "Fragen-Linse. Wähle einen Teil dieser Lektion aus, um dazu einen Prompt für deinen KI-Lernpartner zu bekommen.",
+  "about": "Setz die Brille auf. In Lab fügt sie die Fragen-Linse hinzu: Zeig auf einen Teil einer Lektion und kopiere dazu einen Prompt für einen KI-Lernpartner",
+  "emptyTitle": "Zeig auf das, was du verstehen willst",
+  "emptyHint": "Wähle in dieser Lektion einen Absatz, einen Schritt, etwas Code oder ein Video aus. Du bekommst einen Prompt für einen KI-Assistenten, der dir beim Lernen hilft, statt es für dich zu erledigen.",
+  "ask": "Was möchtest du wissen?",
+  "own": "Oder frag mit eigenen Worten (optional)",
+  "copy": "Prompt kopieren",
+  "change": "Anderen Teil wählen",
+  "preview": "Prompt-Vorschau",
+  "copied": "Prompt kopiert. Füge ihn in deinen KI-Assistenten ein.",
+  "blocked": "Kopieren ist hier blockiert. Der Prompt unten ist markiert: Kopiere ihn von dort.",
+  "picked": "{kind} ausgewählt.",
+  "reminder": "Lies die Antwort, schließ dann den Chat und mach es selbst. Wenn du es nicht laut erklären kannst, hast du es noch nicht verinnerlicht.",
+  "ask-explain": "Erklär es einfach",
+  "ask-example": "Zeig ein kleines Beispiel",
+  "ask-quiz": "Frag mich ab",
+  "ask-why": "Warum ist das wichtig?",
+  "ask-hax": "Wie passt das zu HAX?"
+}

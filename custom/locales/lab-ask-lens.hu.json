@@ -1,0 +1,21 @@
+{
+  "lens": "Kérdezés",
+  "lensSay": "Kérdezés lencse. Jelölje ki a lecke bármely részét, hogy promptot kapjon róla a MI tanulótársának.",
+  "about": "Vegye fel a szemüveget. A Lab oldalon ez a Kérdezés lencsét adja hozzá: mutasson rá a lecke bármely részére, és másoljon róla promptot egy MI tanulótársnak",
+  "emptyTitle": "Mutasson rá arra, amit meg szeretne érteni",
+  "emptyHint": "Jelöljön ki egy bekezdést, lépést, kódrészletet vagy videót ebben a leckében. Kap egy promptot, amelyet beilleszthet egy MI-asszisztensbe; úgy készült, hogy segítsen megtanulni, ne pedig elvégezze Ön helyett.",
+  "ask": "Mit szeretne tudni?",
+  "own": "Vagy kérdezzen a saját szavaival (nem kötelező)",
+  "copy": "Prompt másolása",
+  "change": "Másik rész választása",
+  "preview": "Prompt előnézete",
+  "copied": "A prompt a vágólapra került. Illessze be a MI-asszisztensébe.",
+  "blocked": "A másolás itt le van tiltva. A prompt alább ki van jelölve: onnan másolja ki.",
+  "picked": "Kijelölve: {kind}.",
+  "reminder": "Olvassa el a választ, majd zárja be a csevegést, és csinálja meg maga. Ha nem tudja hangosan elmagyarázni, még nem a sajátja.",
+  "ask-explain": "Magyarázza el egyszerűen",
+  "ask-example": "Mutasson egy kis példát",
+  "ask-quiz": "Kérdezzen ki",
+  "ask-why": "Miért fontos?",
+  "ask-hax": "Hogyan illeszkedik a HAX-ba?"
+}

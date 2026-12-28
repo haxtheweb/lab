@@ -1,0 +1,21 @@
+{
+  "lens": "Sora",
+  "lensSay": "Sorag linzasy. Bu sapak barada AI okuw ýoldaşyňyz üçin görkezme almak üçin sapagyň islendik bölegini saýlaň.",
+  "about": "Äýnekleri dakyň. Lab-de olar Sorag linzasyny goşýar: sapagyň islendik bölegini görkeziň we ol barada AI okuw ýoldaşy üçin görkezmäni göçüriň",
+  "emptyTitle": "Düşünmek isleýän zadyňyzy görkeziň",
+  "emptyHint": "Bu sapakdan abzas, ädim, kod bölegi ýa-da wideo saýlaň. AI kömekçisine goýmak üçin görkezme alarsyňyz; ol işi siziň ýeriňize etmek däl-de, öwrenmäge kömek etmek üçin düzülen.",
+  "ask": "Nämäni bilmek isleýärsiňiz?",
+  "own": "Ýa-da öz sözleriňiz bilen soraň (hökmany däl)",
+  "copy": "Görkezmäni göçür",
+  "change": "Başga bölek saýla",
+  "preview": "Görkezmäni öňünden görmek",
+  "copied": "Görkezme göçürildi. Ony AI kömekçiňize goýuň.",
+  "blocked": "Bu ýerde göçürmek gadagan. Görkezme aşakda saýlanan: ony şol ýerden göçüriň.",
+  "picked": "{kind} saýlandy.",
+  "reminder": "Jogaby okaň, soňra çaty ýapyp, muny özüňiz ediň. Ony sesli düşündirip bilmeseňiz, heniz özleşdirmediňiz.",
+  "ask-explain": "Ýönekeý düşündir",
+  "ask-example": "Kiçijik mysal görkez",
+  "ask-quiz": "Menden sorag sora",
+  "ask-why": "Bu näme üçin möhüm?",
+  "ask-hax": "Bu HAX-a nähili gabat gelýär?"
+}

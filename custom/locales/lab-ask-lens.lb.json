@@ -1,0 +1,21 @@
+{
+  "lens": "Froen",
+  "lensSay": "Lëns „Froen“. Wielt en Deel vun dëser Lektioun aus, fir e Prompt doriwwer fir Äre KI-Léierkolleeg ze kréien.",
+  "about": "Dot de Brëll un. Am Lab setzt en d'Lëns „Froen“ derbäi: weist op en Deel vun enger Lektioun a kopéiert e Prompt doriwwer fir e KI-Léierkolleeg",
+  "emptyTitle": "Weist op dat, wat Dir verstoe wëllt",
+  "emptyHint": "Wielt an dëser Lektioun en Abschnitt, e Schrëtt, e Stéck Code oder e Video aus. Dir kritt e Prompt, deen Dir an en KI-Assistent asetzt, an dee gemaach ass, fir Iech beim Léieren ze hëllefen amplaz et fir Iech ze maachen.",
+  "ask": "Wat wëllt Dir wëssen?",
+  "own": "Oder frot an Ären eegene Wierder (fakultativ)",
+  "copy": "Prompt kopéieren",
+  "change": "En aneren Deel auswielen",
+  "preview": "Virschau vum Prompt",
+  "copied": "Prompt kopéiert. Setzt en an Ären KI-Assistent an.",
+  "blocked": "Kopéieren ass hei gespaart. De Prompt ass hei drënner markéiert: kopéiert en do.",
+  "picked": "{kind} ausgewielt.",
+  "reminder": "Liest d'Äntwert, maacht dann de Chat zou a maacht et selwer. Wann Dir et net haart erkläre kënnt, hutt Dir et nach net verstanen.",
+  "ask-explain": "Einfach erklären",
+  "ask-example": "E klengt Beispill weisen",
+  "ask-quiz": "Frot mech aus",
+  "ask-why": "Firwat ass dat wichteg?",
+  "ask-hax": "Wéi passt dat an HAX?"
+}
