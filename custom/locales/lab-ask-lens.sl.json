@@ -1,0 +1,21 @@
+{
+  "lens": "Vprašaj",
+  "lensSay": "Leča Vprašaj. Izberite kateri koli del te lekcije, da dobite poziv o njem za svojega učnega pomočnika z umetno inteligenco.",
+  "about": "Nadenite si očala. V Lab dodajo lečo Vprašaj: pokažite na kateri koli del lekcije in o njem kopirajte poziv za učnega pomočnika z umetno inteligenco",
+  "emptyTitle": "Pokažite, kaj želite razumeti",
+  "emptyHint": "Izberite odstavek, korak, kos kode ali videoposnetek v tej lekciji. Dobite poziv, ki ga prilepite v pomočnika z umetno inteligenco in je narejen tako, da vam pomaga pri učenju, namesto da bi delo opravil za vas.",
+  "ask": "Kaj želite vedeti?",
+  "own": "Ali vprašajte s svojimi besedami (neobvezno)",
+  "copy": "Kopiraj poziv",
+  "change": "Izberi drug del",
+  "preview": "Predogled poziva",
+  "copied": "Poziv je kopiran. Prilepite ga v svojega pomočnika z umetno inteligenco.",
+  "blocked": "Kopiranje je tukaj blokirano. Poziv je spodaj označen: kopirajte ga od tam.",
+  "picked": "Izbrano: {kind}.",
+  "reminder": "Preberite odgovor, nato zaprite klepet in to naredite sami. Če tega ne znate razložiti na glas, še niste osvojili.",
+  "ask-explain": "Razloži preprosto",
+  "ask-example": "Pokaži majhen primer",
+  "ask-quiz": "Preveri moje znanje",
+  "ask-why": "Zakaj je to pomembno?",
+  "ask-hax": "Kako se to vključuje v HAX?"
+}

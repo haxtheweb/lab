@@ -1,0 +1,21 @@
+{
+  "lens": "Spørg",
+  "lensSay": "Spørg-linse. Vælg en del af denne lektion for at få en prompt om den til din AI-studiemakker.",
+  "about": "Tag brillerne på. I Lab tilføjer de Spørg-linsen: peg på en del af en lektion, og kopiér en prompt om den til en AI-studiemakker",
+  "emptyTitle": "Peg på det, du gerne vil forstå",
+  "emptyHint": "Vælg et afsnit, et trin, noget kode eller en video i denne lektion. Du får en prompt, du kan sætte ind i en AI-assistent, lavet til at hjælpe dig med at lære det i stedet for at gøre det for dig.",
+  "ask": "Hvad vil du gerne vide?",
+  "own": "Eller spørg med dine egne ord (valgfrit)",
+  "copy": "Kopiér prompt",
+  "change": "Vælg en anden del",
+  "preview": "Forhåndsvisning af prompt",
+  "copied": "Prompten er kopieret. Sæt den ind i din AI-assistent.",
+  "blocked": "Kopiering er blokeret her. Prompten er markeret nedenfor: kopiér den derfra.",
+  "picked": "{kind} valgt.",
+  "reminder": "Læs svaret, luk så chatten, og gør det selv. Kan du ikke forklare det højt, har du ikke lært det endnu.",
+  "ask-explain": "Forklar det enkelt",
+  "ask-example": "Vis et lille eksempel",
+  "ask-quiz": "Quiz mig",
+  "ask-why": "Hvorfor er det vigtigt?",
+  "ask-hax": "Hvordan passer det ind i HAX?"
+}

@@ -1,0 +1,21 @@
+{
+  "lens": "Bvunza",
+  "lensSay": "Lenzi yekuBvunza. Sarudza chikamu chipi zvacho chechidzidzo ichi kuti uwane prompt yeshamwari yako yekudzidza yeAI nezvacho.",
+  "about": "Pfeka magirazi. PaLab anowedzera lenzi yeBvunza: nongedza chikamu chipi zvacho chechidzidzo wokopa prompt yeshamwari yekudzidza yeAI nezvacho",
+  "emptyTitle": "Nongedza zvaunoda kunzwisisa",
+  "emptyHint": "Sarudza ndima, danho, imwe kodhi kana vhidhiyo muchidzidzo ichi. Unowana prompt yekuisa mumubatsiri weAI, yakagadzirirwa kukubatsira kuzvidzidza pane kuti akuitire.",
+  "ask": "Uri kuda kuziva chii?",
+  "own": "Kana kuti bvunza nemashoko ako (hazvimanikidzwi)",
+  "copy": "Kopa prompt",
+  "change": "Sarudza chimwe chikamu",
+  "preview": "Kutanga waona prompt",
+  "copied": "Prompt yakopwa. Iise mumubatsiri wako weAI.",
+  "blocked": "Kukopa kwakadziviswa pano. Prompt yasarudzwa pasi apa: ikope kubva ipapo.",
+  "picked": "{kind} yasarudzwa.",
+  "reminder": "Verenga mhinduro, wobva wavhara hurukuro wozviita wega. Kana usingakwanisi kuzvitsanangura nemuromo, hausati wazviziva.",
+  "ask-explain": "Tsanangura zviri nyore",
+  "ask-example": "Ratidza muenzaniso mudiki",
+  "ask-quiz": "Ndibvunze mibvunzo",
+  "ask-why": "Sei zvakakosha?",
+  "ask-hax": "Zvinopindirana sei neHAX?"
+}

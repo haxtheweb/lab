@@ -1,0 +1,21 @@
+{
+  "lens": "Eporandu",
+  "lensSay": "Eporandu lente. Eporavo ko mbo'epy pehẽ oimeraẽva reguereko hag̃ua peteĩ prompt nde IA irũ estudio-pe g̃uarã.",
+  "about": "Emoĩ tesapysoha. Lab-pe omoĩve lente Eporandu: ehechauka mbo'epy pehẽ oimeraẽva ha emokõi peteĩ prompt upéva rehegua peteĩ IA irũ estudio-pe g̃uarã",
+  "emptyTitle": "Ehechauka mba'épa rentendese",
+  "emptyHint": "Eporavo peteĩ párrafo, paso, código térã video ko mbo'epýpe. Rehupytýta peteĩ prompt remboja hag̃ua peteĩ IA pytyvõhárape, ojejapóva nepytyvõ hag̃ua reaprende, ndaha'éi ojapo hag̃ua nde rekovia.",
+  "ask": "Mba'épa reikuaase?",
+  "own": "Térã eporandu nde ñe'ẽme (natekotevẽi)",
+  "copy": "Emokõi prompt",
+  "change": "Eporavo ambue pehẽ",
+  "preview": "Prompt jehecha ypy",
+  "copied": "Prompt oñemokõima. Emboja nde IA pytyvõhárape.",
+  "blocked": "Ko'ápe ndaikatúi oñemokõi. Prompt ojeporavóma iguýpe: emokõi upégui.",
+  "picked": "Ojeporavo: {kind}.",
+  "reminder": "Emoñe'ẽ mbohovái, upéi emboty ñomongeta ha ejapo ndete voi. Ndaikatúiramo remombe'u hatã, ndereikuaaporãi gueteri.",
+  "ask-explain": "Emombe'u hasy'ỹháme",
+  "ask-example": "Ehechauka techapyrã michĩ",
+  "ask-quiz": "Eporandu chéve",
+  "ask-why": "Mba'ére iñimportánte?",
+  "ask-hax": "Mba'éichapa oike HAX-pe?"
+}

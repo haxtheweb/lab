@@ -1,0 +1,21 @@
+{
+  "lens": "Jautāt",
+  "lensSay": "Jautāšanas lēca. Atlasiet jebkuru šīs nodarbības daļu, lai iegūtu par to uzvedni savam MI mācību biedram.",
+  "about": "Uzlieciet brilles. Vietnē Lab tās pievieno jautāšanas lēcu: norādiet uz jebkuru nodarbības daļu un nokopējiet par to uzvedni MI mācību biedram",
+  "emptyTitle": "Norādiet uz to, ko vēlaties saprast",
+  "emptyHint": "Atlasiet šajā nodarbībā rindkopu, soli, koda fragmentu vai video. Jūs saņemsiet uzvedni, ko ielīmēt MI palīgā; tā veidota, lai palīdzētu jums to apgūt, nevis izdarītu jūsu vietā.",
+  "ask": "Ko vēlaties uzzināt?",
+  "own": "Vai jautājiet saviem vārdiem (neobligāti)",
+  "copy": "Kopēt uzvedni",
+  "change": "Izvēlēties citu daļu",
+  "preview": "Uzvednes priekšskatījums",
+  "copied": "Uzvedne nokopēta. Ielīmējiet to savā MI palīgā.",
+  "blocked": "Kopēšana šeit ir bloķēta. Uzvedne zemāk ir atlasīta: nokopējiet to no turienes.",
+  "picked": "Izvēlēts: {kind}.",
+  "reminder": "Izlasiet atbildi, tad aizveriet tērzēšanu un izdariet pats. Ja nevarat to skaļi izskaidrot, jūs to vēl neesat apguvis.",
+  "ask-explain": "Izskaidrot vienkārši",
+  "ask-example": "Parādīt nelielu piemēru",
+  "ask-quiz": "Pārbaudiet mani",
+  "ask-why": "Kāpēc tas ir svarīgi?",
+  "ask-hax": "Kā tas iekļaujas HAX?"
+}

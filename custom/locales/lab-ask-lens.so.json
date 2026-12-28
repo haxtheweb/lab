@@ -1,0 +1,21 @@
+{
+  "lens": "Weydii",
+  "lensSay": "Muraayadda Weydiinta. Dooro qayb kasta oo casharkan ah si aad u hesho tilmaan aad ku weydiiso saaxiibkaaga waxbarashada ee AI.",
+  "about": "Xiro okiyaalaha. Gudaha Lab waxay ku darayaan muraayadda Weydiinta: tilmaan qayb kasta oo cashar ah oo u koobiyee tilmaan saaxiib waxbarasho oo AI ah",
+  "emptyTitle": "Tilmaan waxa aad rabto inaad fahanto",
+  "emptyHint": "Casharkan ka dooro baaragaraaf, tallaabo, xoogaa koodh ah ama muuqaal. Waxaad helaysaa tilmaan aad ku dhejiso kaaliye AI, oo loogu talagalay inuu kaa caawiyo barashada ee uusan adiga kuu qaban.",
+  "ask": "Maxaad rabtaa inaad ogaato?",
+  "own": "Ama ereyadaada ku weydii (ikhtiyaari)",
+  "copy": "Koobiyee tilmaanta",
+  "change": "Dooro qayb kale",
+  "preview": "Hordhaca tilmaanta",
+  "copied": "Tilmaanta waa la koobiyeeyay. Ku dheji kaaliyahaaga AI.",
+  "blocked": "Koobiyeyntu halkan waa ka xiran tahay. Tilmaanta hoos ayaa lagu doortay: halkaas ka koobiyee.",
+  "picked": "{kind} waa la doortay.",
+  "reminder": "Akhri jawaabta, kadib xir wada-sheekaysiga oo adigu samee. Haddaadan cod dheer ku sharxi karin, weli ma hanan.",
+  "ask-explain": "Si fudud u sharax",
+  "ask-example": "Muuji tusaale yar",
+  "ask-quiz": "I imtixaan",
+  "ask-why": "Maxay muhiim u tahay?",
+  "ask-hax": "Sidee bay HAX ugu habboon tahay?"
+}

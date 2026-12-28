@@ -1,0 +1,21 @@
+{
+  "lens": "Funsani",
+  "lensSay": "Lensi ya Funsani. Sankhani mbali iliyonse ya phunziroli kuti mulandire malangizo ofunsira mnzanu wophunzira naye wa AI za mbaliyo.",
+  "about": "Valani magalasi. Mu Lab amawonjezera lensi ya Funsani: lozani mbali iliyonse ya phunziro ndipo koperani malangizo a mnzanu wophunzira naye wa AI",
+  "emptyTitle": "Lozani zomwe mukufuna kumvetsa",
+  "emptyHint": "Sankhani ndime, sitepe, khodi ina kapena kanema m'phunziroli. Mulandira malangizo oti muike mu wothandizira wa AI, opangidwa kuti akuthandizeni kuphunzira osati kukuchitirani.",
+  "ask": "Mukufuna kudziwa chiyani?",
+  "own": "Kapena funsani m'mawu anuanu (ngati mukufuna)",
+  "copy": "Koperani malangizo",
+  "change": "Sankhani mbali ina",
+  "preview": "Chiwonetsero cha malangizo",
+  "copied": "Malangizo akoperedwa. Aikeni mu wothandizira wanu wa AI.",
+  "blocked": "Kukopera kwaletsedwa pano. Malangizo asankhidwa pansipa: akopereni kuchokera pamenepo.",
+  "picked": "{kind} yasankhidwa.",
+  "reminder": "Werengani yankho, kenako tsekani macheza ndipo chitani nokha. Ngati simungathe kufotokoza mokweza, simunazidziwebe.",
+  "ask-explain": "Fotokozani mosavuta",
+  "ask-example": "Onetsani chitsanzo chaching'ono",
+  "ask-quiz": "Ndifunseni mafunso",
+  "ask-why": "Chifukwa chiyani zili zofunika?",
+  "ask-hax": "Zikugwirizana bwanji ndi HAX?"
+}

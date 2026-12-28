@@ -1,0 +1,21 @@
+{
+  "lens": "Întreabă",
+  "lensSay": "Lentila de întrebări. Selectează orice parte a acestei lecții ca să primești un prompt despre ea pentru colegul tău de studiu cu IA.",
+  "about": "Pune-ți ochelarii. În Lab ei adaugă lentila de întrebări: indică orice parte a unei lecții și copiază un prompt despre ea pentru un coleg de studiu cu IA",
+  "emptyTitle": "Indică ce vrei să înțelegi",
+  "emptyHint": "Selectează un paragraf, un pas, niște cod sau un videoclip din această lecție. Primești un prompt de lipit într-un asistent IA, conceput să te ajute să înveți, nu să facă treaba în locul tău.",
+  "ask": "Ce vrei să știi?",
+  "own": "Sau întreabă cu propriile cuvinte (opțional)",
+  "copy": "Copiază promptul",
+  "change": "Alege altă parte",
+  "preview": "Previzualizarea promptului",
+  "copied": "Promptul a fost copiat. Lipește-l în asistentul tău IA.",
+  "blocked": "Copierea este blocată aici. Promptul este selectat mai jos: copiază-l de acolo.",
+  "picked": "Ai ales: {kind}.",
+  "reminder": "Citește răspunsul, apoi închide conversația și fă singur. Dacă nu poți explica cu voce tare, încă nu stăpânești subiectul.",
+  "ask-explain": "Explică-mi simplu",
+  "ask-example": "Arată un mic exemplu",
+  "ask-quiz": "Testează-mă",
+  "ask-why": "De ce contează?",
+  "ask-hax": "Cum se încadrează în HAX?"
+}

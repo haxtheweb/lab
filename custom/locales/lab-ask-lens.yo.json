@@ -1,0 +1,21 @@
+{
+  "lens": "Béèrè",
+  "lensSay": "Lẹ́ńsì Béèrè. Yan apá èyíkéyìí nínú ẹ̀kọ́ yìí láti gba ìtọ́ni fún ọ̀rẹ́ ìkàwé AI rẹ nípa rẹ̀.",
+  "about": "Wọ gíláàsì ojú. Nínú Ilé-ìwádìí wọ́n fi lẹ́ńsì Béèrè kún un: tọ́ka sí apá èyíkéyìí nínú ẹ̀kọ́ kí o sì da ìtọ́ni kọ fún ọ̀rẹ́ ìkàwé AI nípa rẹ̀",
+  "emptyTitle": "Tọ́ka sí ohun tí o fẹ́ lóye",
+  "emptyHint": "Yan ìpínrọ̀ kan, ìgbésẹ̀ kan, kóòdù díẹ̀ tàbí fídíò kan nínú ẹ̀kọ́ yìí. Wàá gba ìtọ́ni láti lẹ̀ sínú olùrànlọ́wọ́ AI, tí a ṣe láti ràn ọ́ lọ́wọ́ láti kọ́ ọ dípò kí ó ṣe é fún ọ.",
+  "ask": "Kí ni o fẹ́ mọ̀?",
+  "own": "Tàbí béèrè ní ọ̀rọ̀ tìrẹ (kò pọndandan)",
+  "copy": "Dà ìtọ́ni kọ",
+  "change": "Yan apá mìíràn",
+  "preview": "Àwòtẹ́lẹ̀ ìtọ́ni",
+  "copied": "A ti da ìtọ́ni kọ. Lẹ̀ ẹ́ sínú olùrànlọ́wọ́ AI rẹ.",
+  "blocked": "A dènà ẹ̀dà ṣíṣe níbí. A ti yan ìtọ́ni náà nísàlẹ̀: da kọ láti ibẹ̀.",
+  "picked": "A ti yan {kind}.",
+  "reminder": "Ka ìdáhùn náà, lẹ́yìn náà pa ìfọ̀rọ̀wérọ̀ náà dé kí o sì ṣe é fúnra rẹ. Tí o kò bá lè ṣàlàyé rẹ̀ sókè, kò tíì di tìrẹ.",
+  "ask-explain": "Ṣàlàyé rẹ̀ lọ́nà tó rọrùn",
+  "ask-example": "Fi àpẹẹrẹ kékeré hàn",
+  "ask-quiz": "Dán mi wò",
+  "ask-why": "Kí ló dé tó fi ṣe pàtàkì?",
+  "ask-hax": "Báwo ni ó ṣe wọ inú HAX?"
+}

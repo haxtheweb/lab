@@ -1,0 +1,21 @@
+{
+  "lens": "Gaafadhu",
+  "lensSay": "Leensii gaaffii. Kutaa barnoota kanaa kamiyyuu filadhuutii hiriyaa qo'annoo AI keetiif ajaja argadhu.",
+  "about": "Ookulaa kaawwadhu. Lab keessatti leensii Gaafadhu ni dabalu: kutaa barnootaa kamiyyuu irratti qubiitii hiriyaa qo'annoo AI tiif ajaja waraabi",
+  "emptyTitle": "Waan hubachuu barbaaddu irratti qubi",
+  "emptyHint": "Barnoota kana keessaa keeyyata, tarkaanfii, koodii yookiin viidiyoo filadhu. Ajaja gargaaraa AI keessatti maxxanstu argatta, kan akka siif hojjetu osoo hin taane akka baratu si gargaaruuf qophaa'e.",
+  "ask": "Maal beekuu barbaadda?",
+  "own": "Yookiin jecha mataa keetiin gaafadhu (dirqii miti)",
+  "copy": "Ajaja waraabi",
+  "change": "Kutaa biraa filadhu",
+  "preview": "Dursa ajajaa",
+  "copied": "Ajajni waraabameera. Gargaaraa AI kee keessatti maxxansi.",
+  "blocked": "Asitti waraabuun dhorkameera. Ajajni armaan gaditti filatameera: achii waraabi.",
+  "picked": "{kind} filatameera.",
+  "reminder": "Deebii dubbisi, ergasii haasawa cufiitii ofii keetiin hojjedhu. Yoo sagalee ol fuudhuun ibsuu hin dandeenye, ammaaf kan kee hin taane.",
+  "ask-explain": "Salphaatti naaf ibsi",
+  "ask-example": "Fakkeenya xiqqaa agarsiisi",
+  "ask-quiz": "Na qori",
+  "ask-why": "Maaliif barbaachisaa dha?",
+  "ask-hax": "HAX keessatti akkamitti walsima?"
+}

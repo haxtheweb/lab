@@ -1,0 +1,21 @@
+{
+  "lens": "Spyr",
+  "lensSay": "Spyr-linsan. Vel ein og hvønn part av hesi frálærustundini fyri at fáa boð um hann til tín AI-lesifelaga.",
+  "about": "Tak brillurnar á. Í Lab leggja tær Spyr-linsuna afturat: peika á ein og hvønn part av einari frálærustund og avrita boð um hann til ein AI-lesifelaga",
+  "emptyTitle": "Peika á tað, tú vilt skilja",
+  "emptyHint": "Vel eitt petti, eitt stig, eitt sindur av kotu ella eitt sjónband í hesi frálærustundini. Tú fært boð, sum tú kanst líma inn í ein AI-hjálpara, gjørd til at hjálpa tær at læra tað heldur enn at gera tað fyri teg.",
+  "ask": "Hvat vilt tú vita?",
+  "own": "Ella spyr við tínum egnu orðum (valfrítt)",
+  "copy": "Avrita boð",
+  "change": "Vel ein annan part",
+  "preview": "Forsýning av boðunum",
+  "copied": "Boðini avritað. Líma tey inn í tín AI-hjálpara.",
+  "blocked": "Avriting er forðað her. Boðini eru vald niðanfyri: avrita tey haðani.",
+  "picked": "Valt: {kind}.",
+  "reminder": "Les svarið, lat síðan kjattið aftur og ger tað sjálv/ur. Kanst tú ikki greiða frá tí við egnum orðum, so dugir tú tað ikki enn.",
+  "ask-explain": "Greið einfalt frá",
+  "ask-example": "Vís eitt lítið dømi",
+  "ask-quiz": "Spyr meg út",
+  "ask-why": "Hví hevur tað týdning?",
+  "ask-hax": "Hvussu hóskar tað inn í HAX?"
+}

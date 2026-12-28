@@ -1,0 +1,21 @@
+{
+  "lens": "Spyrja",
+  "lensSay": "Spurningalinsa. Veldu hvaða hluta þessarar kennslustundar sem er til að fá fyrirmæli um hann fyrir gervigreindarnámsfélagann þinn.",
+  "about": "Settu upp gleraugun. Í Lab bæta þau við Spurningalinsunni: bentu á hvaða hluta kennslustundar sem er og afritaðu fyrirmæli um hann fyrir gervigreindarnámsfélaga",
+  "emptyTitle": "Bentu á það sem þú vilt skilja",
+  "emptyHint": "Veldu málsgrein, skref, kóða eða myndband í þessari kennslustund. Þú færð fyrirmæli til að líma inn í gervigreindaraðstoð, gerð til að hjálpa þér að læra efnið frekar en að vinna það fyrir þig.",
+  "ask": "Hvað viltu vita?",
+  "own": "Eða spyrðu með þínum eigin orðum (valfrjálst)",
+  "copy": "Afrita fyrirmæli",
+  "change": "Velja annan hluta",
+  "preview": "Forskoðun fyrirmæla",
+  "copied": "Fyrirmælin voru afrituð. Límdu þau inn í gervigreindaraðstoðina þína.",
+  "blocked": "Lokað er á afritun hér. Fyrirmælin eru valin fyrir neðan: afritaðu þau þaðan.",
+  "picked": "{kind} valið.",
+  "reminder": "Lestu svarið, lokaðu svo spjallinu og gerðu þetta sjálf(ur). Ef þú getur ekki útskýrt það upphátt hefurðu ekki enn náð tökum á því.",
+  "ask-explain": "Útskýra á einfaldan hátt",
+  "ask-example": "Sýna lítið dæmi",
+  "ask-quiz": "Spyrðu mig út úr",
+  "ask-why": "Af hverju skiptir það máli?",
+  "ask-hax": "Hvernig passar það inn í HAX?"
+}

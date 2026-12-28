@@ -1,0 +1,21 @@
+{
+  "lens": "Buza",
+  "lensSay": "Ilensi yokuBuza. Khetha nayiphi na indawo yesi sifundo ukuze ufumane umyalelo ongayo weqabane lakho lokufunda le-AI.",
+  "about": "Nxiba iigogile. Kwi-Lab zongeza ilensi yokuBuza: khomba nayiphi na indawo yesifundo uze ukope umyalelo ongayo weqabane lokufunda le-AI",
+  "emptyTitle": "Khomba oko ufuna ukukuqonda",
+  "emptyHint": "Khetha umhlathi, inyathelo, ikhowudi okanye ividiyo kwesi sifundo. Ufumana umyalelo wokuncamathisela kumncedisi we-AI, owenzelwe ukukunceda uyifunde kunokuba akwenzele yona.",
+  "ask": "Ufuna ukwazi ntoni?",
+  "own": "Okanye buza ngamazwi akho (ukhetho)",
+  "copy": "Kopa umyalelo",
+  "change": "Khetha enye indawo",
+  "preview": "Ukujonga umyalelo kwangaphambili",
+  "copied": "Umyalelo ukotshiwe. Wuncamathisele kumncedisi wakho we-AI.",
+  "blocked": "Ukukopa kuvaliwe apha. Umyalelo ukhethiwe ngezantsi: wukope apho.",
+  "picked": "{kind} ikhethiwe.",
+  "reminder": "Funda impendulo, uze uvale incoko uzenzele ngokwakho. Ukuba awukwazi ukuyichaza ngokuvakalayo, awukayiqondi.",
+  "ask-explain": "Yichaze ngokulula",
+  "ask-example": "Bonisa umzekelo omncinane",
+  "ask-quiz": "Ndivavanye",
+  "ask-why": "Kutheni ibalulekile?",
+  "ask-hax": "Ingena njani kwi-HAX?"
+}

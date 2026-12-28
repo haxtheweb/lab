@@ -1,0 +1,21 @@
+{
+  "lens": "Uliza",
+  "lensSay": "Lenzi ya Uliza. Chagua sehemu yoyote ya somo hili ili upate maelekezo kuihusu kwa mwenzako wa masomo wa AI.",
+  "about": "Vaa miwani. Katika Lab inaongeza lenzi ya Uliza: onyesha sehemu yoyote ya somo na unakili maelekezo kuihusu kwa mwenzako wa masomo wa AI",
+  "emptyTitle": "Onyesha unachotaka kuelewa",
+  "emptyHint": "Chagua aya, hatua, msimbo au video katika somo hili. Utapata maelekezo ya kubandika kwenye msaidizi wa AI, yaliyoundwa kukusaidia kujifunza badala ya kukufanyia.",
+  "ask": "Unataka kujua nini?",
+  "own": "Au uliza kwa maneno yako mwenyewe (hiari)",
+  "copy": "Nakili maelekezo",
+  "change": "Chagua sehemu nyingine",
+  "preview": "Hakikisho la maelekezo",
+  "copied": "Maelekezo yamenakiliwa. Yabandike kwenye msaidizi wako wa AI.",
+  "blocked": "Kunakili kumezuiwa hapa. Maelekezo yamechaguliwa hapa chini: yanakili kutoka hapo.",
+  "picked": "{kind} imechaguliwa.",
+  "reminder": "Soma jibu, kisha funga gumzo na uifanye mwenyewe. Ikiwa huwezi kuieleza kwa sauti, bado hujaimiliki.",
+  "ask-explain": "Ieleze kwa urahisi",
+  "ask-example": "Onyesha mfano mdogo",
+  "ask-quiz": "Niulize maswali",
+  "ask-why": "Kwa nini ni muhimu?",
+  "ask-hax": "Inaingiaje katika HAX?"
+}

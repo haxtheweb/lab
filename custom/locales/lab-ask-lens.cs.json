@@ -1,0 +1,21 @@
+{
+  "lens": "Zeptat se",
+  "lensSay": "Čočka Zeptat se. Vyberte libovolnou část této lekce a získáte zadání, se kterým se na ni můžete zeptat svého studijního parťáka s AI.",
+  "about": "Nasaďte si brýle. V Lab přidají čočku Zeptat se: ukažte na libovolnou část lekce a zkopírujte o ní zadání pro studijního parťáka s AI",
+  "emptyTitle": "Ukažte na to, čemu chcete porozumět",
+  "emptyHint": "Vyberte v této lekci odstavec, krok, kus kódu nebo video. Dostanete zadání k vložení do asistenta s AI, které vám pomůže se to naučit, ne to udělat za vás.",
+  "ask": "Co chcete vědět?",
+  "own": "Nebo se zeptejte vlastními slovy (nepovinné)",
+  "copy": "Kopírovat zadání",
+  "change": "Vybrat jinou část",
+  "preview": "Náhled zadání",
+  "copied": "Zadání zkopírováno. Vložte ho do svého asistenta s AI.",
+  "blocked": "Kopírování je zde zablokované. Zadání je vybrané níže: zkopírujte ho odtud.",
+  "picked": "Vybráno: {kind}.",
+  "reminder": "Přečtěte si odpověď, pak chat zavřete a udělejte to sami. Pokud to nedokážete nahlas vysvětlit, ještě to neumíte.",
+  "ask-explain": "Vysvětli to jednoduše",
+  "ask-example": "Ukaž malý příklad",
+  "ask-quiz": "Vyzkoušej mě",
+  "ask-why": "Proč na tom záleží?",
+  "ask-hax": "Jak to zapadá do HAX?"
+}

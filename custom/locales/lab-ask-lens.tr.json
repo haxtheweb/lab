@@ -1,0 +1,21 @@
+{
+  "lens": "Sor",
+  "lensSay": "Sorma merceği. Bu dersle ilgili yapay zekâ çalışma arkadaşınız için bir istem almak üzere dersin herhangi bir bölümünü seçin.",
+  "about": "Gözlükleri takın. Lab'de Sorma merceğini eklerler: bir dersin herhangi bir bölümünü gösterin ve onunla ilgili yapay zekâ çalışma arkadaşı için bir istem kopyalayın",
+  "emptyTitle": "Anlamak istediğiniz şeyi gösterin",
+  "emptyHint": "Bu dersten bir paragraf, bir adım, biraz kod veya bir video seçin. Bir yapay zekâ asistanına yapıştıracağınız, işi sizin yerinize yapmak için değil öğrenmenize yardım etmek için hazırlanmış bir istem alırsınız.",
+  "ask": "Ne bilmek istiyorsunuz?",
+  "own": "Ya da kendi sözlerinizle sorun (isteğe bağlı)",
+  "copy": "İstemi kopyala",
+  "change": "Başka bir bölüm seç",
+  "preview": "İstem önizlemesi",
+  "copied": "İstem kopyalandı. Yapay zekâ asistanınıza yapıştırın.",
+  "blocked": "Burada kopyalama engellenmiş. İstem aşağıda seçili: oradan kopyalayın.",
+  "picked": "{kind} seçildi.",
+  "reminder": "Cevabı okuyun, sonra sohbeti kapatıp işi kendiniz yapın. Yüksek sesle anlatamıyorsanız henüz tam öğrenmemişsiniz demektir.",
+  "ask-explain": "Basitçe açıkla",
+  "ask-example": "Küçük bir örnek göster",
+  "ask-quiz": "Bana soru sor",
+  "ask-why": "Bu neden önemli?",
+  "ask-hax": "HAX'ın neresine oturuyor?"
+}

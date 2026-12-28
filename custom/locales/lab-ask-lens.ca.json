@@ -1,0 +1,21 @@
+{
+  "lens": "Pregunta",
+  "lensSay": "Lent «Pregunta». Seleccioneu qualsevol part d'aquesta lliçó per obtenir una indicació sobre aquesta part per al vostre company d'estudi d'IA.",
+  "about": "Poseu-vos les ulleres. A Lab afegeixen la lent «Pregunta»: assenyaleu qualsevol part d'una lliçó i copieu una indicació sobre aquesta part per a un company d'estudi d'IA",
+  "emptyTitle": "Assenyaleu el que voleu entendre",
+  "emptyHint": "Seleccioneu un paràgraf, un pas, una mica de codi o un vídeo d'aquesta lliçó. Obtindreu una indicació per enganxar en un assistent d'IA, pensada per ajudar-vos a aprendre-ho, no per fer-ho en lloc vostre.",
+  "ask": "Què voleu saber?",
+  "own": "O pregunteu-ho amb les vostres paraules (opcional)",
+  "copy": "Copia la indicació",
+  "change": "Tria una altra part",
+  "preview": "Previsualització de la indicació",
+  "copied": "S'ha copiat la indicació. Enganxeu-la al vostre assistent d'IA.",
+  "blocked": "Aquí la còpia està bloquejada. La indicació està seleccionada a sota: copieu-la des d'allà.",
+  "picked": "S'ha triat: {kind}.",
+  "reminder": "Llegiu la resposta, després tanqueu el xat i feu-ho pel vostre compte. Si no ho podeu explicar en veu alta, encara no ho domineu.",
+  "ask-explain": "Explica-ho de manera senzilla",
+  "ask-example": "Mostra un petit exemple",
+  "ask-quiz": "Fes-me preguntes",
+  "ask-why": "Per què és important?",
+  "ask-hax": "Com encaixa amb HAX?"
+}

@@ -1,0 +1,21 @@
+{
+  "lens": "Jụọ",
+  "lensSay": "Lenzị Jụọ. Họrọ akụkụ ọ bụla nke ihe ọmụmụ a ka ị nweta ntụziaka banyere ya maka enyi ọmụmụ AI gị.",
+  "about": "Yiri ugogbe anya ahụ. Na Lab ha na-agbakwunye lenzị Jụọ: tụọ aka n'akụkụ ọ bụla nke ihe ọmụmụ ma detuo ntụziaka banyere ya maka enyi ọmụmụ AI",
+  "emptyTitle": "Tụọ aka n'ihe ị chọrọ ịghọta",
+  "emptyHint": "Họrọ paragraf, nzọụkwụ, koodu ma ọ bụ vidiyo dị n'ihe ọmụmụ a. Ị ga-enweta ntụziaka ị ga-amado n'ime onye enyemaka AI, nke e mere iji nyere gị aka ịmụta ya kama imere gị ya.",
+  "ask": "Gịnị ka ị chọrọ ịmara?",
+  "own": "Ma ọ bụ jụọ n'okwu nke gị (nhọrọ)",
+  "copy": "Detuo ntụziaka",
+  "change": "Họrọ akụkụ ọzọ",
+  "preview": "Nlele mbụ ntụziaka",
+  "copied": "Edetuola ntụziaka. Mado ya n'ime onye enyemaka AI gị.",
+  "blocked": "Egbochiri idetu ihe ebe a. Ahọpụtara ntụziaka ahụ n'okpuru: detuo ya site ebe ahụ.",
+  "picked": "Ahọrọla {kind}.",
+  "reminder": "Gụọ azịza ahụ, mechie mkparịta ụka ahụ, meekwa ya n'onwe gị. Ọ bụrụ na ị nweghị ike ịkọwa ya n'ọnụ, ị ghọtabeghị ya.",
+  "ask-explain": "Kọwaa ya n'ụzọ dị mfe",
+  "ask-example": "Gosi obere ihe atụ",
+  "ask-quiz": "Nye m ajụjụ nnwale",
+  "ask-why": "Gịnị mere o ji dị mkpa?",
+  "ask-hax": "Kedu ka o si dabara na HAX?"
+}

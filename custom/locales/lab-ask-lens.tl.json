@@ -1,0 +1,21 @@
+{
+  "lens": "Magtanong",
+  "lensSay": "Ask lens. Pumili ng anumang bahagi ng araling ito para makakuha ng prompt tungkol dito para sa iyong AI study buddy.",
+  "about": "Isuot ang goggles. Sa Lab, idinadagdag nito ang Ask lens: ituro ang anumang bahagi ng aralin at kumopya ng prompt tungkol dito para sa AI study buddy",
+  "emptyTitle": "Ituro ang gusto mong maintindihan",
+  "emptyHint": "Pumili ng talata, hakbang, code o video sa araling ito. Makakakuha ka ng prompt na idi-paste sa AI assistant, ginawa para tulungan kang matutunan ito at hindi para gawin ito para sa iyo.",
+  "ask": "Ano ang gusto mong malaman?",
+  "own": "O magtanong sa sarili mong salita (opsyonal)",
+  "copy": "Kopyahin ang prompt",
+  "change": "Pumili ng ibang bahagi",
+  "preview": "Preview ng prompt",
+  "copied": "Nakopya ang prompt. I-paste ito sa iyong AI assistant.",
+  "blocked": "Naka-block ang pagkopya rito. Napili na sa ibaba ang prompt: kopyahin ito mula roon.",
+  "picked": "Napili ang {kind}.",
+  "reminder": "Basahin ang sagot, saka isara ang chat at gawin mo ito mismo. Kung hindi mo ito maipaliwanag nang malakas, hindi mo pa ito tunay na alam.",
+  "ask-explain": "Ipaliwanag nang simple",
+  "ask-example": "Magpakita ng maliit na halimbawa",
+  "ask-quiz": "Bigyan ako ng quiz",
+  "ask-why": "Bakit ito mahalaga?",
+  "ask-hax": "Paano ito umaangkop sa HAX?"
+}

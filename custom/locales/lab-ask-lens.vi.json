@@ -1,0 +1,21 @@
+{
+  "lens": "Hỏi",
+  "lensSay": "Lăng kính Hỏi. Chọn bất kỳ phần nào của bài học này để nhận một lời nhắc về phần đó cho bạn học AI của bạn.",
+  "about": "Đeo kính vào. Trong Lab, kính có thêm lăng kính Hỏi: chỉ vào phần bất kỳ của bài học và sao chép lời nhắc về phần đó cho bạn học AI",
+  "emptyTitle": "Chỉ vào điều bạn muốn hiểu",
+  "emptyHint": "Chọn một đoạn văn, một bước, một đoạn mã hoặc một video trong bài học này. Bạn sẽ nhận một lời nhắc để dán vào trợ lý AI, được soạn để giúp bạn tự học chứ không làm thay bạn.",
+  "ask": "Bạn muốn biết điều gì?",
+  "own": "Hoặc hỏi theo cách của bạn (không bắt buộc)",
+  "copy": "Sao chép lời nhắc",
+  "change": "Chọn phần khác",
+  "preview": "Xem trước lời nhắc",
+  "copied": "Đã sao chép lời nhắc. Hãy dán vào trợ lý AI của bạn.",
+  "blocked": "Việc sao chép bị chặn ở đây. Lời nhắc đã được chọn sẵn bên dưới: hãy sao chép từ đó.",
+  "picked": "Đã chọn {kind}.",
+  "reminder": "Đọc câu trả lời, rồi đóng cuộc trò chuyện và tự mình làm. Nếu chưa giải thích được thành lời thì bạn chưa thực sự nắm được.",
+  "ask-explain": "Giải thích đơn giản",
+  "ask-example": "Cho một ví dụ nhỏ",
+  "ask-quiz": "Đố tôi",
+  "ask-why": "Tại sao điều này quan trọng?",
+  "ask-hax": "Nó liên quan thế nào đến HAX?"
+}

@@ -1,0 +1,21 @@
+{
+  "lens": "Galdetu",
+  "lensSay": "Galdetu lentea. Hautatu ikasgai honen edozein zati, horri buruzko prompt bat lortzeko zure AA ikaskidearentzat.",
+  "about": "Jarri betaurrekoak. Lab-en Galdetu lentea gehitzen dute: seinalatu ikasgai baten edozein zati eta kopiatu horri buruzko prompt bat AA ikaskide batentzat",
+  "emptyTitle": "Seinalatu ulertu nahi duzuna",
+  "emptyHint": "Hautatu ikasgai honetako paragrafo bat, urrats bat, kode zati bat edo bideo bat. AA laguntzaile batean itsasteko prompt bat lortuko duzu, ikasten laguntzeko egina, eta ez zure ordez egiteko.",
+  "ask": "Zer jakin nahi duzu?",
+  "own": "Edo galdetu zure hitzekin (aukerakoa)",
+  "copy": "Kopiatu prompta",
+  "change": "Hautatu beste zati bat",
+  "preview": "Promptaren aurrebista",
+  "copied": "Prompta kopiatu da. Itsatsi zure AA laguntzailean.",
+  "blocked": "Kopiatzea blokeatuta dago hemen. Prompta behean hautatuta dago: kopiatu handik.",
+  "picked": "Hautatuta: {kind}.",
+  "reminder": "Irakurri erantzuna, itxi txata eta egin zeuk. Ozen azaltzeko gai ez bazara, oraindik ez duzu barneratu.",
+  "ask-explain": "Azaldu modu errazean",
+  "ask-example": "Erakutsi adibide txiki bat",
+  "ask-quiz": "Egidazu galderak",
+  "ask-why": "Zergatik da garrantzitsua?",
+  "ask-hax": "Nola txertatzen da HAXen?"
+}

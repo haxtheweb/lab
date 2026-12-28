@@ -5,6 +5,8 @@
 import { DDD } from "@haxtheweb/d-d-d/d-d-d.js";
 import { html, css } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import "@haxtheweb/simple-fields/lib/simple-fields-field.js";
+import { I18NMixin } from "@haxtheweb/i18n-manager/lib/I18NMixin.js";
+import { fill, LOCALES, localesPath } from "./lab-words.js";
 
 /**
  * `web-request-sim`
@@ -24,13 +26,69 @@ const SEED = [
 
 const LAYERS = ["browser", "network", "server", "database"];
 
-export class WebRequestSim extends DDD {
+// Table, column and people's names, SQL, HTTP and what the server and the
+// database answer are code: they stay as they are in every language.
+const WORDS = {
+  title: "Cast list app",
+  intro: "Add a character and watch the request travel. The numbered boxes light up as each layer does its job.",
+  browser: "Browser",
+  browserLayer: "Browser (front end)",
+  network: "Network",
+  networkLayer: "Network (HTTP)",
+  server: "Server",
+  serverLayer: "Server (back end)",
+  database: "Database",
+  name: "Name",
+  isMain: "Main character?",
+  insert: "Insert",
+  reload: "Reload page",
+  error: "Error: {error}",
+  shows: "What the browser shows",
+  character: "Character",
+  mainColumn: "Main?",
+  yes: "yes",
+  no: "no",
+  noRows: "No rows came back",
+  source: "View source (what the server actually sent)",
+  request: "Request",
+  response: "Response",
+  nothingSent: "Nothing sent yet. Press Insert.",
+  tableName: "Characters table",
+  emptyTable: "Empty table",
+  tableGone: "The Characters table is gone.",
+  preparedOn: "Prepared statement: on",
+  preparedOff: "Prepared statement: off",
+  restore: "Restore database",
+  tryThis: "Turn prepared statements off, then try inserting {code} and press Reload page.",
+  nameFirst: "Type a name first. The server can't insert nothing.",
+  step1Insert: "1 of 5: the browser packs the form into a request.",
+  step1Reload: "1 of 5: the browser asks for the page again.",
+  step2: "2 of 5: the request travels across the network to the server.",
+  step3: "3 of 5: the server runs PHP, which builds a SQL query.",
+  step4: "4 of 5: the database runs the query and hands back rows.",
+  step4Gone: "4 of 5: the database can't find the table.",
+  step5: "5 of 5: HTML travels back. The browser draws it.",
+  doneError: "The page came back with an error. Read it: errors are clues.",
+  done: "Done. Everything you see in the browser is HTML the server sent.",
+  restored: "The database was restored from last night's backup.",
+  nowOn: "Prepared statements on: input travels separately from the SQL.",
+  nowOff: "Prepared statements off: input is glued into the SQL text.",
+};
+
+export class WebRequestSim extends I18NMixin(DDD) {
   static get tag() {
     return "web-request-sim";
   }
 
   constructor() {
     super();
+    this.t = { ...this.t, ...WORDS };
+    this.registerLocalization({
+      context: this,
+      namespace: "web-request-sim",
+      localesPath,
+      locales: LOCALES,
+    });
     this.title = "Cast list app";
     this.prepared = true;
     this.rows = SEED.map((r) => ({ ...r }));
@@ -403,28 +461,28 @@ export class WebRequestSim extends DDD {
     }
     const name = (this.name || "").trim();
     if (kind === "insert" && !name) {
-      this.status = "Type a name first. The server can't insert nothing.";
+      this.status = this.t.nameFirst;
       return;
     }
     this.busy = true;
     const body = kind === "insert" ? `name=${encodeURIComponent(name)}&main=${this.main ? 1 : 0}` : "";
-    await this._step("browser", kind === "insert" ? "1 of 5: the browser packs the form into a request." : "1 of 5: the browser asks for the page again.");
+    await this._step("browser", kind === "insert" ? this.t.step1Insert : this.t.step1Reload);
     this._addLog("→", kind === "insert" ? `POST /db.php\n${body}` : "GET /db.php");
-    await this._step("network", "2 of 5: the request travels across the network to the server.");
+    await this._step("network", this.t.step2);
     if (kind === "insert") {
       this._runInsert(name, this.main);
     } else {
       this.serverError = "";
       this.sql = "SELECT Name, Main FROM Characters";
     }
-    await this._step("server", "3 of 5: the server runs PHP, which builds a SQL query.");
-    await this._step("database", this.tableExists ? "4 of 5: the database runs the query and hands back rows." : "4 of 5: the database can't find the table.");
+    await this._step("server", this.t.step3);
+    await this._step("database", this.tableExists ? this.t.step4 : this.t.step4Gone);
     this.page = this._buildPage();
     const code = this.page.error ? (this.tableExists ? "500 Internal Server Error" : "500 Internal Server Error (no table)") : "200 OK";
     this._addLog("←", `${code}\ncontent-type: text/html`);
-    await this._step("network", "5 of 5: HTML travels back. The browser draws it.");
+    await this._step("network", this.t.step5);
     this.active = "";
-    this.status = this.page.error ? "The page came back with an error. Read it: errors are clues." : "Done. Everything you see in the browser is HTML the server sent.";
+    this.status = this.page.error ? this.t.doneError : this.t.done;
     if (kind === "insert") {
       this.name = "";
       this.main = false;
@@ -439,12 +497,12 @@ export class WebRequestSim extends DDD {
     this.sql = "SELECT Name, Main FROM Characters";
     this.page = this._buildPage();
     this.log = [];
-    this.status = "The database was restored from last night's backup.";
+    this.status = this.t.restored;
   }
 
   _togglePrepared() {
     this.prepared = !this.prepared;
-    this.status = this.prepared ? "Prepared statements on: input travels separately from the SQL." : "Prepared statements off: input is glued into the SQL text.";
+    this.status = this.prepared ? this.t.nowOn : this.t.nowOff;
   }
 
   _submit(e) {
@@ -454,69 +512,70 @@ export class WebRequestSim extends DDD {
 
   render() {
     const on = (l) => (this.active === l ? "on" : "");
+    const tryThis = this.t.tryThis.split("{code}");
     return html`
       <div class="frame">
-        <h3>${this.title}</h3>
-        <p class="intro">Add a character and watch the request travel. The numbered boxes light up as each layer does its job.</p>
+        <h3>${this.title === WORDS.title ? this.t.title : this.title}</h3>
+        <p class="intro">${this.t.intro}</p>
         <div class="layers">
-          <section class="${on("browser")}" aria-label="Browser">
-            <h4><span class="num" aria-hidden="true">1</span> Browser (front end)</h4>
+          <section class="${on("browser")}" aria-label="${this.t.browser}">
+            <h4><span class="num" aria-hidden="true">1</span> ${this.t.browserLayer}</h4>
             <span class="address">https://example.edu/db.php</span>
             <form @submit="${this._submit}">
               <simple-fields-field
                 type="text"
-                label="Name"
+                label="${this.t.name}"
                 .value="${this.name}"
                 @value-changed="${(e) => { this.name = e.detail.value; }}"
               ></simple-fields-field>
               <simple-fields-field
                 type="checkbox"
-                label="Main character?"
+                label="${this.t.isMain}"
                 .value="${this.main}"
                 @value-changed="${(e) => { this.main = !!e.detail.value; }}"
               ></simple-fields-field>
               <div class="row">
-                <button class="primary" type="submit" ?disabled="${this.busy}">Insert</button>
-                <button type="button" ?disabled="${this.busy}" @click="${() => this._send("reload")}">Reload page</button>
+                <button class="primary" type="submit" ?disabled="${this.busy}">${this.t.insert}</button>
+                <button type="button" ?disabled="${this.busy}" @click="${() => this._send("reload")}">${this.t.reload}</button>
               </div>
             </form>
-            ${this.page.error ? html`<p class="error">Error: ${this.page.error}</p>` : html`
+            ${this.page.error ? html`<p class="error">${fill(this.t.error, { error: this.page.error })}</p>` : html`
               <table>
-                <caption class="empty">What the browser shows</caption>
-                <thead><tr><th scope="col">Character</th><th scope="col">Main?</th></tr></thead>
+                <caption class="empty">${this.t.shows}</caption>
+                <thead><tr><th scope="col">${this.t.character}</th><th scope="col">${this.t.mainColumn}</th></tr></thead>
                 <tbody>
-                  ${this.page.rows.length ? this.page.rows.map((r) => html`<tr><td>${r.name}</td><td>${r.main ? "yes" : "no"}</td></tr>`) : html`<tr><td colspan="2" class="empty">No rows came back</td></tr>`}
+                  ${this.page.rows.length ? this.page.rows.map((r) => html`<tr><td>${r.name}</td><td>${r.main ? this.t.yes : this.t.no}</td></tr>`) : html`<tr><td colspan="2" class="empty">${this.t.noRows}</td></tr>`}
                 </tbody>
               </table>`}
             <details>
-              <summary>View source (what the server actually sent)</summary>
+              <summary>${this.t.source}</summary>
               <pre>${this._source()}</pre>
             </details>
           </section>
-          <section class="${on("network")}" aria-label="Network">
-            <h4><span class="num" aria-hidden="true">2</span> Network (HTTP)</h4>
-            ${this.log.length ? html`<ol class="log">${this.log.map((l) => html`<li><span class="dir">${l.dir === "→" ? "Request →" : "← Response"}</span>\n${l.text}</li>`)}</ol>` : html`<p class="empty">Nothing sent yet. Press Insert.</p>`}
+          <section class="${on("network")}" aria-label="${this.t.network}">
+            <h4><span class="num" aria-hidden="true">2</span> ${this.t.networkLayer}</h4>
+            ${this.log.length ? html`<ol class="log">${this.log.map((l) => html`<li><span class="dir">${l.dir === "→" ? this.t.request + " →" : "← " + this.t.response}</span>\n${l.text}</li>`)}</ol>` : html`<p class="empty">${this.t.nothingSent}</p>`}
           </section>
-          <section class="${on("server")}" aria-label="Server">
-            <h4><span class="num" aria-hidden="true">3</span> Server (back end)</h4>
+          <section class="${on("server")}" aria-label="${this.t.server}">
+            <h4><span class="num" aria-hidden="true">3</span> ${this.t.serverLayer}</h4>
             <pre>${this.sql}</pre>
           </section>
-          <section class="${on("database")}" aria-label="Database">
-            <h4><span class="num" aria-hidden="true">4</span> Database</h4>
+          <section class="${on("database")}" aria-label="${this.t.database}">
+            <h4><span class="num" aria-hidden="true">4</span> ${this.t.database}</h4>
             ${this.tableExists ? html`
               <table>
-                <caption class="empty">Characters table</caption>
+                <caption class="empty">${this.t.tableName}</caption>
                 <thead><tr><th scope="col">ID</th><th scope="col">Name</th><th scope="col">Main</th></tr></thead>
                 <tbody>
-                  ${this.rows.length ? this.rows.map((r, i) => html`<tr><td>${i + 1}</td><td>${r.name}</td><td>${r.main ? 1 : 0}</td></tr>`) : html`<tr><td colspan="3" class="empty">Empty table</td></tr>`}
+                  ${this.rows.length ? this.rows.map((r, i) => html`<tr><td>${i + 1}</td><td>${r.name}</td><td>${r.main ? 1 : 0}</td></tr>`) : html`<tr><td colspan="3" class="empty">${this.t.emptyTable}</td></tr>`}
                 </tbody>
-              </table>` : html`<p class="error">The Characters table is gone.</p>`}
+              </table>` : html`<p class="error">${this.t.tableGone}</p>`}
           </section>
         </div>
         <div class="safety">
-          <button type="button" aria-pressed="${this.prepared ? "true" : "false"}" ?disabled="${this.busy}" @click="${this._togglePrepared}">Prepared statement: ${this.prepared ? "on" : "off"}</button>
-          <button type="button" ?disabled="${this.busy}" @click="${this._restore}">Restore database</button>
-          <p>Turn prepared statements off, then try inserting <code>Robert'); DROP TABLE Characters; --</code> and press Reload page.</p>
+          <button type="button" aria-pressed="${this.prepared ? "true" : "false"}" ?disabled="${this.busy}" @click="${this._togglePrepared}">${this.prepared ? this.t.preparedOn : this.t.preparedOff}</button>
+          <button type="button" ?disabled="${this.busy}" @click="${this._restore}">${this.t.restore}</button>
+          <p>${tryThis[0]}<code>Robert'); DROP TABLE Characters; --</code>${tryThis[1]}</p>
         </div>
         <p class="live" role="status" aria-live="polite">${this.status}</p>
       </div>

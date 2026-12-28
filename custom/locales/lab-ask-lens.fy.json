@@ -1,0 +1,21 @@
+{
+  "lens": "Freegje",
+  "lensSay": "Freegjelins. Selektearje in part fan dizze les om in prompt deroer te krijen foar jo AI-stúdzjemaat.",
+  "about": "Set de stofbril op. Yn Lab foeget dy de Freegjelins ta: wiis in part fan in les oan en kopiearje in prompt deroer foar in AI-stúdzjemaat",
+  "emptyTitle": "Wiis oan wat jo begripe wolle",
+  "emptyHint": "Selektearje in alinea, in stap, wat koade of in fideo yn dizze les. Jo krije in prompt om yn in AI-assistint te plakken, makke om jo te helpen it te learen ynstee fan it foar jo te dwaan.",
+  "ask": "Wat wolle jo witte?",
+  "own": "Of freegje it yn jo eigen wurden (opsjoneel)",
+  "copy": "Prompt kopiearje",
+  "change": "In oar part kieze",
+  "preview": "Foarbyld fan de prompt",
+  "copied": "Prompt kopiearre. Plak him yn jo AI-assistint.",
+  "blocked": "Kopiearjen is hjir blokkearre. De prompt is hjirûnder selektearre: kopiearje him dêrwei.",
+  "picked": "{kind} keazen.",
+  "reminder": "Lês it antwurd, slút dan it petear en doch it sels. As jo it net lûdop útlizze kinne, hawwe jo it noch net yn 'e macht.",
+  "ask-explain": "Lis it ienfâldich út",
+  "ask-example": "In lyts foarbyld toane",
+  "ask-quiz": "Oerhear my",
+  "ask-why": "Wêrom is it wichtich?",
+  "ask-hax": "Hoe past it yn HAX?"
+}
