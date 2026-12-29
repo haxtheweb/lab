@@ -8,6 +8,14 @@ This repository is the HAX Lab site, published at [lab.hax.cloud](https://lab.ha
 
 The commits here also help associate github user names to past contributors
 
+## Working on the site
+
+- `npm start` (or `hax serve` with the [HAX CLI](https://github.com/haxtheweb/create) installed) runs the site locally with [haxcms-nodejs](https://github.com/haxtheweb/haxcms-nodejs). It needs Node.js 22 or newer.
+- Site structure lives in `site.json` ([JSON Outline Schema](https://github.com/haxtheweb/json-outline-schema)); page content lives in `pages/<id>/index.html`.
+- Change structure through the HAX editor or the `hax` CLI. Generated files (`llms.txt`, feeds, search index, manifests) are rebuilt by tooling, so don't hand-edit them.
+- Agents: start with [AGENTS.md](AGENTS.md).
+- New to HAX? The [onboarding guide](https://github.com/haxtheweb/issues/blob/master/CONTRIBUTING.md) covers getting set up. Issues for this site go in the unified queue at [haxtheweb/issues](https://github.com/haxtheweb/issues).
+
 ## HAX Lab past contributors
 
 - [Aarya Awasthy](https://www.linkedin.com/in/aarya-awasthy/) - 2 Portfolio themes for HAXcms, Summer 2025
